@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Finite volumes on dressed balls</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A finite-volume method whose cells are read from a 3D image of a soil or a rock. Diffusion, flow, transport, drainage and microbial decomposition on one small set of cells, with experiments that run in your browser.">
+<meta property="og:title" content="Finite volumes on dressed balls">
+<meta property="og:description" content="Simulate what happens inside the pores of a soil or a rock, directly from its 3D image. Interactive paper page.">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='12' cy='13' r='10' fill='%23c1121f'/%3E%3Ccircle cx='24' cy='23' r='6.5' fill='%231565b0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#idea">Skip to the content</a>
+<nav aria-label="Sections"><div class="wrap">
+  <a class="home" href="#top">Dressed balls</a>
+  <div class="scroll"><a href="#idea">The idea</a><a href="#lab">Draw pores</a><a href="#experiments">Experiments</a><a href="#results">Results</a><a href="#cost">Cost</a><a href="#limits">Limits</a><a href="#use">Use it</a></div>
+</div></nav>
+
+<header id="top"><div class="wrap hero">
+  <div class="intro">
+    <h1>Finite volumes on dressed balls</h1>
+    <p class="lead">Simulate what happens inside the pores of a soil or a rock, directly from its 3D image, on cells that are measured on the image itself.</p>
+    <p>One set of cells carries diffusion, flow, transport, drainage and microbial decomposition. It holds about 7 times fewer unknowns than the voxels of a soil, and up to 1000 times fewer on a finely scanned sandstone.</p>
+    <p class="links" id="links"></p>
+    <p class="by">Mouad Klai, 2026 · <a href="mailto:phd.klai@gmail.com">phd.klai@gmail.com</a></p>
+  </div>
+  <figure>
+    <div class="stage" id="hero3d" data-label="A tracer moving through the pore space of a block of soil, computed live"></div>
+    <figcaption><span id="hero-read">Preparing the block of soil…</span> A tracer carried by water through a 1.9 mm block of real soil, computed in your browser on <b>8,958 dressed cells</b> instead of 57,924 voxels. Drag to turn it.</figcaption>
+  </figure>
+</div></header>
+
+<main>
+<section id="idea"><div class="wrap">
+  <h2>Cells that take the shape of the pores</h2>
+  <div class="two">
+    <div class="prose">
+      <p>An X-ray scan turns a soil or a rock into millions of small cubes, the voxels. The usual simulation puts one unknown in every pore voxel. It is accurate, but long or repeated runs become expensive.</p>
+      <p>Networks of balls or pores are much cheaper, but they replace the real pores by ideal shapes, so they need a calibration.</p>
+      <p>Dressed balls stand between the two. They start from balls, like a network, and end with a true partition of the pore voxels, like a mesh. Every volume, area and distance is measured on the image.</p>
+    </div>
+    <div class="prose">
+      <p>Two neighbouring cells exchange a flux that depends on the area they share and on the distance between the centres of their balls:</p>
+      <div class="eq scroll"><math display="block"><mrow><msub><mi>F</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mi>D</mi><mspace width=".15em"/><mfrac><msub><mi>A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><msub><mi>d</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mfrac><mo>(</mo><msub><mi>u</mi><mi>i</mi></msub><mo>−</mo><msub><mi>u</mi><mi>j</mi></msub><mo>)</mo><mo>,</mo><mspace width="1.2em"/><msub><mi>A</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msub><mi mathvariant="bold-italic">S</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>·</mo><msub><mi mathvariant="bold-italic">n</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow></math></div>
+      <p><i>S</i><sub>ij</sub> is the sum of the oriented voxel faces between the two cells and <i>n</i><sub>ij</sub> the direction from one centre to the other. The scheme conserves mass exactly and creates no artificial minimum or maximum, whatever the time step. Diffusion needs no fitted constant.</p>
+    </div>
+  </div>
+
+  <div class="demo" id="build">
+    <div class="steps" role="group" aria-label="Steps of the construction">
+      <button type="button" data-s="0" aria-pressed="true"><b>Image</b>the pore voxels</button>
+      <button type="button" data-s="1"><b>Cover</b>the largest balls that fit</button>
+      <button type="button" data-s="2"><b>Dress</b>every voxel joins one ball</button>
+      <button type="button" data-s="3"><b>Connect</b>cells that share a face</button>
+    </div>
+    <div class="grid side">
+      <div class="stage tall" id="build3d" data-label="The construction of the dressed cells on a block of soil"></div>
+      <div class="panel">
+        <p id="build-text" aria-live="polite"></p>
+        <label for="build-cut">Cut into the block</label>
+        <input type="range" id="build-cut" min="0" max="79" value="0">
+        <div id="build-cell" class="readout" aria-live="polite"></div>
+      </div>
+    </div>
+    <p class="note">Crop A of the Bullion Field soil image: 80³ voxels of 24 µm, a sandy loam scanned <span class="soil-state"></span>. These are the balls and cells used in the paper.</p>
+  </div>
+</div></section>
+
+<section id="lab" class="tint"><div class="wrap">
+  <h2>Draw your own pores</h2>
+  <p class="wide">Paint solid or pore on the image, or load a picture of your own. The cells are rebuilt and the diffusion problem is solved again each time you lift the pointer, on the dressed cells and on every pixel, so you can see where the method is right and where it is not.</p>
+  <div class="demo">
+    <div class="grid side">
+      <div>
+        <div class="seg" id="lab-view" role="group" aria-label="What to show">
+          <button type="button" data-v="pores">Pores</button><button type="button" data-v="balls">Balls</button><button type="button" data-v="cells" aria-pressed="true">Cells</button><button type="button" data-v="links">Connections</button><button type="button" data-v="field">Concentration</button><button type="button" data-v="error">Error</button>
+        </div>
+        <div class="flat" id="lab-box"><canvas id="lab-canvas" aria-label="Drawing area: paint solid or pore"></canvas><span class="side-in">c = 1</span><span class="side-out">c = 0</span><div id="lab-busy" hidden>computing…</div></div>
+        <div id="lab-key" class="key"></div>
+      </div>
+      <div class="panel">
+        <label for="lab-preset">Start from</label>
+        <select id="lab-preset"><option value="grains">Round grains</option><option value="soil">Soil-like texture</option><option value="cracks">Crack network</option><option value="pipe">One pore with a throat</option><option value="sandstone">Real sandstone slice, 2 µm</option><option value="blank">Empty pore space</option></select>
+        <div class="row"><button type="button" id="lab-new">New random image</button><label class="file" for="lab-file">Load a picture<input type="file" id="lab-file" accept="image/*"></label></div>
+        <div id="lab-threshold-row" hidden><label for="lab-threshold">Grey level that separates pore (dark) from solid: <output id="lab-threshold-out"></output></label><input type="range" id="lab-threshold" min="1" max="254" value="128"></div>
+        <span class="lab">Brush</span>
+        <div class="row"><div class="seg" id="lab-brush" role="group" aria-label="Brush"><button type="button" data-b="0" aria-pressed="true">Solid</button><button type="button" data-b="1">Pore</button></div><input type="range" id="lab-size" min="1" max="12" value="4" aria-label="Brush size"></div>
+        <label for="lab-rmin">Smallest ball allowed, r<sub>min</sub>: <output id="lab-rmin-out">1</output> pixel<span id="lab-rmin-s"></span></label>
+        <input type="range" id="lab-rmin" min="1" max="6" value="1">
+        <table class="stats"><tbody>
+          <tr><th>Pore pixels</th><td id="lab-npix">–</td></tr>
+          <tr><th>Dressed cells</th><td id="lab-ncell">–</td></tr>
+          <tr><th>D<sub>eff</sub>/D, pixels</th><td id="lab-dpix">–</td></tr>
+          <tr><th>D<sub>eff</sub>/D, dressed</th><td id="lab-dcell">–</td></tr>
+          <tr><th>Difference</th><td id="lab-err">–</td></tr>
+        </tbody></table>
+        <p id="lab-msg" class="readout" aria-live="polite"></p>
+      </div>
+    </div>
+    <p class="note">This is a two-dimensional version of the same construction, written for this page: areas become lengths. Its errors are often larger than the 3 to 10% of the 3D tests in the paper. Pictures you load stay on your computer.</p>
+  </div>
+</div></section>
+
+<section id="experiments"><div class="wrap">
+  <h2>One set of cells, four experiments</h2>
+  <p class="wide">The cells are built once. Diffusion, flow, transport and biology then use the same cells and the same shared faces, so nothing is interpolated from one grid to another. Everything below takes place in the same 1.9 mm block of soil.</p>
+
+  <article id="diffusion">
+    <div class="head"><h3>Diffusion: against every voxel</h3><p>A substance enters from one side. The voxels are the reference. The ball network has the same balls, but ideal contacts and a diffusion factor fitted on this very block. The dressed balls have nothing fitted. Run them at the same time to compare the fields, or race them.</p></div>
+    <div class="demo">
+      <div class="bar"><button type="button" class="go" id="diff-run">Pause</button><button type="button" id="diff-reset">Restart</button>
+        <div class="seg" id="diff-mode" role="group" aria-label="Mode"><button type="button" data-m="sync" aria-pressed="true">Same time</button><button type="button" data-m="race">Race</button></div>
+        <label class="inline" for="diff-cut">Cut <input type="range" id="diff-cut" min="0" max="79" value="0"></label></div>
+      <div class="panes" id="diff-heads"></div>
+      <div class="stage wide3" id="diff3d" data-label="Concentration in the pores for three models"></div>
+      <div class="key" id="diff-key"></div>
+      <div class="grid three">
+        <div><h4>Difference with the voxels</h4><div class="chart" id="diff-err"></div></div>
+        <div><h4>Amount that has left the block</h4><div class="chart" id="diff-out"></div></div>
+        <div><h4>Computing time in your browser</h4><div id="diff-time" class="hbars"></div></div>
+      </div>
+      <p class="note">Computed live, with implicit time steps of 43 s for a molecule that diffuses at 6.7 × 10⁻¹⁰ m²/s. All three use the same iterative solver here. The paper uses direct factorisations on a larger block (crop C): 9.8 s for the dressed balls and 94 s for the voxels, plus 8.1 s to build the cells once.</p>
+    </div>
+  </article>
+
+  <article id="tracer">
+    <div class="head"><h3>Flow and transport: change the Péclet number</h3><p>Water is pushed from the inlet to the outlet, and a tracer follows it. The Péclet number compares the speed of the flow with diffusion. The grey curves are the voxel reference of the paper, driven by a full Stokes flow. The red curve is computed now, with the flow of the dressed balls themselves.</p></div>
+    <div class="demo">
+      <div class="bar"><button type="button" class="go" id="tr-run">Pause</button><button type="button" id="tr-reset">Restart</button>
+        <label class="inline" for="tr-pe">Péclet number <output id="tr-pe-out">10</output> <input type="range" id="tr-pe" min="-1" max="2.5" step="0.05" value="1"></label>
+        <div class="seg" id="tr-show" role="group" aria-label="Colour by"><button type="button" data-c="tracer" aria-pressed="true">Tracer</button><button type="button" data-c="flow">Flow paths</button><button type="button" data-c="pressure">Pressure</button></div></div>
+      <div class="grid half">
+        <div><div class="stage" id="tr3d" data-label="Tracer in the pores"></div><div class="key" id="tr-key"></div></div>
+        <div><h4>Concentration at the outlet</h4><div class="chart big" id="tr-chart"></div><div id="tr-read" class="readout" aria-live="polite"></div></div>
+      </div>
+      <p class="note">Computed live. The flow uses one fitted constant, λ = 1.185, learned on the other soil crops and not on this one.</p>
+    </div>
+  </article>
+
+  <article id="drainage">
+    <div class="head"><h3>Drainage: pull harder on the water</h3><p>Air enters from the inlet and replaces water in the widest pores first. Some water loses its way out and stays trapped. Move the suction and compare the two air phases.</p></div>
+    <div class="demo">
+      <div class="bar"><label class="inline grow" for="dr-step">Suction <output id="dr-out"></output> <input type="range" id="dr-step" min="0" max="23" value="14"></label></div>
+      <div class="grid wide-left">
+        <div><div class="panes two-panes"><span><b>Voxels</b>pore morphology</span><span><b>Dressed balls</b>trapping on the voxels</span></div>
+          <div class="stage wide3" id="dr3d" data-label="Air and water in the pores, voxels and dressed balls"></div><div class="key" id="dr-key"></div></div>
+        <div><h4>Water left in the pores</h4><div class="chart big" id="dr-chart"></div><div id="dr-read" class="readout" aria-live="polite"></div></div>
+      </div>
+      <p class="note">Saved results: the 24 states were computed beforehand with the code of the paper. The suction is that of a perfectly wetting water with a surface tension of 0.072 N/m.</p>
+    </div>
+  </article>
+
+  <article id="microbes">
+    <div class="head"><h3>Decomposition: place the bacteria yourself</h3><p>The pores hold dissolved organic matter. Click on them to place colonies. Each colony eats what is around it, breathes CO₂, and depends on diffusion for the rest. Where you put them decides how fast the carbon goes.</p></div>
+    <div class="demo">
+      <div class="bar"><button type="button" class="go" id="bio-run">Run two days</button><button type="button" id="bio-scatter">Scatter 20 colonies</button><button type="button" id="bio-one">Gather 20 at one place</button><button type="button" id="bio-clear">Clear</button>
+        <label class="inline" for="bio-rate">Uptake rate × <output id="bio-rate-out">1</output> <input type="range" id="bio-rate" min="0.5" max="1.5" step="0.1" value="1"></label></div>
+      <div class="grid half">
+        <div><div class="stage" id="bio3d" data-label="Dissolved organic matter in the pores; click to place bacteria"></div><div class="key" id="bio-key"></div></div>
+        <div><h4>Carbon in the block (µg)</h4><div class="chart big" id="bio-chart"></div><div id="bio-read" class="readout" aria-live="polite"></div></div>
+      </div>
+      <p class="note">Computed live, with the kinetics of the paper: Monod uptake, respiration and mortality, one step every 30 s. Each colony holds 52,000 bacteria. This block and these colonies are for exploring; the paper's own test, with 525 hot-spots, is shown below.</p>
+    </div>
+  </article>
+</div></section>
+
+<section id="results" class="tint"><div class="wrap">
+  <h2>What the paper measures</h2>
+  <p class="wide">All the charts below show saved results of the paper, computed on one laptop. Point at any mark to read it.</p>
+
+  <article>
+    <div class="head"><h3>Accuracy against time</h3><p>Lower and further left is better. The dressed balls sit close to the reference and take a small part of its time, once the cells are built. The dashed line is that construction, done once for all five problems.</p></div>
+    <div class="demo"><div class="seg" id="acc-tabs" role="group" aria-label="Problem"></div><div class="chart xl" id="acc-chart"></div><p id="acc-text" class="readout"></p></div>
+  </article>
+
+  <article>
+    <div class="head"><h3>No calibration for diffusion</h3><p>Effective diffusivity of nine soil blocks along their connected axes, 26 cases, divided by the voxel value. The error of the dressed balls lies between −13% and +3%. The networks are off by factors that change from case to case, so one correction cannot repair them.</p></div>
+    <div class="demo"><div class="chart l" id="deff-chart"></div></div>
+  </article>
+
+  <article>
+    <div class="head"><h3>Close to the reference everywhere, not only on average</h3><p>Organic matter around bacteria on one slice of soil. Drag the line to compare each model with the lattice Boltzmann reference. The ball network was calibrated on this block, and its total CO₂ is only 5% low, yet its field is 13 to 16% off during the first day.</p></div>
+    <div class="demo"><div class="bar"><label class="inline" for="sw-model">Model <select id="sw-model"><option value="dressed">Dressed balls</option><option value="graph">Calibrated ball network</option><option value="regions">Skeleton regions</option><option value="VGA">Voxel graph</option></select></label>
+      <div class="seg" id="sw-time" role="group" aria-label="Time"><button type="button" data-t="0.01">15 min</button><button type="button" data-t="0.1">2.4 h</button><button type="button" data-t="0.5" aria-pressed="true">12 h</button><button type="button" data-t="2.0">2 days</button></div>
+      <label class="check"><input type="checkbox" id="sw-diff"> Show the difference</label></div>
+      <div class="grid half"><div><div class="flat square" id="sw-box"><canvas id="sw-canvas" aria-label="Comparison of two models on a slice"></canvas><span class="tag l" id="sw-l"></span><span class="tag r">Lattice Boltzmann</span><input type="range" id="sw-pos" min="0" max="100" value="50" aria-label="Position of the dividing line"></div><div class="key" id="sw-key"></div></div>
+        <div><div id="sw-stats"></div></div></div></div>
+  </article>
+
+  <article>
+    <div class="head"><h3>Scan finer, then coarsen with balls</h3><p>The same sandstone, scanned at 6 and at 2 µm. On the fine scan, the smallest ball allowed becomes a dial: larger balls, fewer cells, nearly the same error. A few thousand cells on the fine scan do as well for diffusivity as 88,629 voxels on the coarse one, and far better for permeability.</p></div>
+    <div class="demo"><div class="seg" id="sa-tabs" role="group" aria-label="Model"></div>
+      <div class="grid side rev"><div class="flat square" id="sa-box"><canvas id="sa-canvas" aria-label="Slice of the sandstone and its cells"></canvas></div>
+      <div><div id="sa-read"></div><div class="seg" id="sa-what" role="group" aria-label="Quantity"><button type="button" data-q="deff" aria-pressed="true">Diffusivity</button><button type="button" data-q="K">Permeability</button></div><div class="chart l" id="sa-chart"></div></div></div>
+      <p class="note">Bentheimer sandstone, public scans of Jackson et al. (Zenodo 5542624). Errors are against the 2 µm voxels: eight blocks and three axes for diffusivity, eight blocks for permeability. The flow constant comes from the soil and was not refitted.</p></div>
+  </article>
+</div></section>
+
+<section id="cost"><div class="wrap">
+  <h2>When does it pay off?</h2>
+  <p class="wide">Building the cells takes time. For one small steady problem, solving on the voxels is faster. The gain comes when the cells are used again: many time steps, many parameter values, several processes, or an image too large for a voxel solver. Set your own case.</p>
+  <div class="demo">
+    <div class="bar"><div class="seg" id="co-img" role="group" aria-label="Image"><button type="button" data-i="soil" aria-pressed="true">Soil, 128³</button><button type="button" data-i="rock">Sandstone, 225³</button></div>
+      <div class="seg" id="co-kind" role="group" aria-label="Kind of run"><button type="button" data-k="each" aria-pressed="true">Transient runs</button><button type="button" data-k="steady">Steady solves</button></div>
+      <label class="inline grow" for="co-n">Number of runs <output id="co-n-out">30</output> <input type="range" id="co-n" min="0" max="3" step="0.05" value="1.5"></label></div>
+    <div id="co-bars" class="hbars big"></div>
+    <p id="co-text" class="verdict" aria-live="polite"></p>
+    <p class="note">Times measured on the author's laptop with four threads. A transient run has 100 implicit steps. Each run includes its own factorisation, as when the parameters change.</p>
+  </div>
+</div></section>
+
+<section id="limits" class="ink"><div class="wrap">
+  <h2>What it does not do</h2>
+  <div class="cards">
+    <div><h3>It does not converge to the voxel solution</h3><p>Diffusivity comes out too low, typically by 3 to 10%. A finer image reduces this slowly, and not at all when the cells keep the same physical size. Use it as a coarse model with a known bias.</p></div>
+    <div><h3>Its flow constant is not universal</h3><p>Flow needs one constant. Learned on the soil, it gives the sandstone permeability within 11%. On ideal shapes such as packs of spheres, it can be wrong by up to 16%.</p></div>
+    <div><h3>It does not give the velocity in each pore</h3><p>It finds the main flow paths and the permeability. The local speed is off by about 30%, so it is not a tool for wall shear stress.</p></div>
+    <div><h3>It does not make a single small solve faster</h3><p>On the 128³ soil block, building the cells takes about three times as long as one steady voxel solve.</p></div>
+  </div>
+</div></section>
+
+<section id="use"><div class="wrap">
+  <h2>Use it</h2>
+  <div class="two">
+    <div>
+      <p>Any 3D array with <code>True</code> in the pores can be used. The repository holds the code, the saved results and a notebook that redraws every figure of the paper.</p>
+      <p><b>A Python package is coming soon.</b> It will build the cells from a 3D image of any porous medium and run diffusion, flow, transport, drainage and decomposition on it.</p>
+      <p id="use-links" class="links"></p>
+    </div>
+    <div class="code"><button type="button" data-copy="code-py">Copy</button><pre id="code-py">import numpy as np
+import dressed_balls as db
+
+pore = np.load('results/crop_C_covering.npz')['pore']
+
+balls = db.cover_with_balls(pore)
+cells = db.dressed_cells(pore, balls)
+print(pore.sum(), 'pore voxels become', cells.n, 'cells')
+
+print(db.effective_diffusivity(cells, pore.shape))</pre></div>
+  </div>
+  <h3>Cite the paper</h3>
+  <div class="code"><button type="button" data-copy="code-bib">Copy</button><pre id="code-bib"></pre></div>
+  <div class="two small">
+    <div><h3>Data</h3><p>The Bullion Field soil image is on <a href="https://www.kaggle.com/datasets/mouadklai/threed-image-sandy-loam-soil/data">Kaggle</a>. The sandstone scans are on <a href="https://doi.org/10.5281/zenodo.5542624">Zenodo</a> (CC BY 4.0). The code is under the MIT licence.</p>
+      <h3>Author contributions</h3><p>M. Klai conceived the study and the idea of using the balls as finite-volume control volumes, building on his earlier work on ball and voxel models of soil. He developed the original ball-based representation and its first implementation, provided the soil image, chose the physical problems and the experiments, directed the development of the method, and decided the content of the paper. He verified the code, the results and the text, and takes full responsibility for them.</p></div>
+    <div><h3>Use of AI tools</h3><p>Claude (Anthropic) was used under the author's direction to develop and reorganise the code from the author's implementation, to run numerical experiments, to prepare the figures, to draft, condense and edit the text, and to search the literature and check citations.</p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Finite volumes on dressed balls · Mouad Klai · <a href="mailto:phd.klai@gmail.com">phd.klai@gmail.com</a></p><p><a href="#top">Back to the top</a></p></div></footer>
+<div id="tip" role="status" hidden></div>
+<script src="config.js"></script>
+<script src="data/soil.js"></script><script src="data/numbers.js"></script><script src="data/decomp.js"></script><script src="data/sandstone.js"></script>
+<script src="js/core.js"></script><script src="js/core2d.js"></script><script src="js/viewer.js"></script><script src="js/charts.js"></script>
+<script src="js/results.js"></script><script src="js/lab.js"></script><script src="js/experiments.js"></script>
+</body>
+</html>
