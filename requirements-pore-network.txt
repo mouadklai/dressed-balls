@@ -1,0 +1,9 @@
+# Only for experiments/pore_network.py, in a separate environment (then build the kernels there too):
+#   pip install -r requirements-pore-network.txt
+#   python setup.py build_ext --inplace
+#   python -m experiments.pore_network
+openpnm==3.6.6
+porespy==3.3.1
+Cython>=3.0
+setuptools
+tifffile

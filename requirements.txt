@@ -1,0 +1,16 @@
+# versions used for the paper: numpy 2.5, scipy 1.18, scikit-image 0.26, pyamg 5.4, pypardiso 0.4,
+# matplotlib 3.11, pyvista 0.49, Cython 3.3 (Python 3.13)
+numpy>=2.0
+scipy>=1.14
+scikit-image>=0.24
+pyamg>=5.2
+# fast direct solver, Intel and AMD processors only; SciPy's own solver is used without it
+pypardiso>=0.4.6; platform_machine == "AMD64" or platform_machine == "x86_64"
+edt
+tifffile
+psutil
+matplotlib>=3.9
+pyvista>=0.44
+Cython>=3.0
+setuptools
+notebook

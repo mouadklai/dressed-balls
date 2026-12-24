@@ -1,0 +1,4022 @@
+{
+ "tube_N16_r1": {
+  "tag": "tube_N16_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 1216,
+  "n_cells": 202,
+  "n_faces": 618,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.29687499999999933,
+  "D_dressed": 0.2777323644558253,
+  "err": -0.06448045656984958,
+  "contrib_rel": {
+   "radical": 0.06448045656985273,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": 7.554894991559134e-18,
+   "outlet box": 2.140935083780863e-17
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 1.2518734366381633e-16,
+   "misalignment (Prop. 3)": 0.06448045656985256,
+   "two-point difference": 4.337566242276564e-17
+  },
+  "budget_residual_rel": -3.1553707015662416e-15,
+  "classes": {
+   "radical": {
+    "n": 618,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.24355526328244764,
+    "rel_defect": 0.27154826735892224
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06448045656984958,
+   "no correction (S.n > 0)": -0.06448045656984958,
+   "|S|": -0.0017668433456479171,
+   "|Sigma| counted": 0.21997246992394137
+  },
+  "cells_disconnected": 0,
+  "wall": 4.331368684768677,
+  "N": 16,
+  "mode": "r1",
+  "porosity": 0.296875
+ },
+ "tube_N24_r1": {
+  "tag": "tube_N24_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 3936,
+  "n_cells": 529,
+  "n_faces": 1728,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.28472222222222116,
+  "D_dressed": 0.2770593245313722,
+  "err": -0.026913591889811017,
+  "contrib_rel": {
+   "radical": 0.026913591889816204,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": -3.6063075753005274e-17,
+   "outlet box": 1.851965913168863e-18
+  },
+  "mech_rel": {
+   "sub-face gradient variation": -4.9597396945052113e-17,
+   "misalignment (Prop. 3)": 0.026913591889816377,
+   "two-point difference": -1.0621437407914151e-16
+  },
+  "budget_residual_rel": -5.175737887055894e-15,
+  "classes": {
+   "radical": {
+    "n": 1728,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.23508233416488278,
+    "rel_defect": 0.2649646807674044
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.026913591889811017,
+   "no correction (S.n > 0)": -0.026913591889811017,
+   "|S|": 0.020954351917724434,
+   "|Sigma| counted": 0.3069701472140882
+  },
+  "cells_disconnected": 0,
+  "wall": 3.7300143241882324,
+  "N": 24,
+  "mode": "r1",
+  "porosity": 0.2847222222222222
+ },
+ "tube_N32_r1": {
+  "tag": "tube_N32_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 9088,
+  "n_cells": 990,
+  "n_faces": 3352,
+  "gap_voxel_fraction": 0.011773767605633803,
+  "D_vox": 0.2773437500000001,
+  "D_dressed": 0.27237702774214256,
+  "err": -0.01790818166213426,
+  "contrib_rel": {
+   "radical": 0.019544019901387426,
+   "mixed": -0.0008851794116151575,
+   "gap": -0.0005750117996544022,
+   "corrected": -0.00017564702797866544,
+   "inlet box": -2.2149843357124733e-16,
+   "outlet box": -4.330867801333984e-18
+  },
+  "mech_rel": {
+   "sub-face gradient variation": -1.0446012945955327e-16,
+   "misalignment (Prop. 3)": 0.017908181662139616,
+   "two-point difference": -3.5922923471424644e-16
+  },
+  "budget_residual_rel": -4.7254844794608755e-15,
+  "classes": {
+   "radical": {
+    "n": 3228,
+    "area_share": 0.9332663063968832,
+    "flux_share": 0.9380035026269702,
+    "sin_area_weighted": 0.23466481336667844,
+    "rel_defect": 0.2643630379893309
+   },
+   "mixed": {
+    "n": 78,
+    "area_share": 0.05667965313560387,
+    "flux_share": 0.052539404553415076,
+    "sin_area_weighted": 0.24837661637470335,
+    "rel_defect": 0.2047276026633433
+   },
+   "gap": {
+    "n": 44,
+    "area_share": 0.00980268945582506,
+    "flux_share": 0.009457092819614769,
+    "sin_area_weighted": 0.34576702890371097,
+    "rel_defect": 0.4066356227886559
+   },
+   "corrected": {
+    "n": 2,
+    "area_share": 0.00025135101168782207,
+    "flux_share": 1.244383074886337e-18,
+    "sin_area_weighted": 0.9486832980505138,
+    "rel_defect": 178020406149703.12
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.01790818166213426,
+   "no correction (S.n > 0)": -0.017915909346668202,
+   "|S|": 0.02563312562883535,
+   "|Sigma| counted": 0.34461496116029
+  },
+  "cells_disconnected": 0,
+  "wall": 4.30672025680542,
+  "N": 32,
+  "mode": "r1",
+  "porosity": 0.27734375
+ },
+ "tube_N32_scaled": {
+  "tag": "tube_N32_scaled",
+  "rmin": 2,
+  "axis": 0,
+  "n_vox": 9088,
+  "n_cells": 28,
+  "n_faces": 83,
+  "gap_voxel_fraction": 0.3725792253521127,
+  "D_vox": 0.2773437500000001,
+  "D_dressed": 0.2601533216701322,
+  "err": -0.06198238947107293,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.05309818375732697,
+   "gap": 0.008884205713744792,
+   "corrected": -0.0,
+   "inlet box": -7.181127702683905e-17,
+   "outlet box": -1.7544630302056316e-17
+  },
+  "mech_rel": {
+   "sub-face gradient variation": -4.672264021569261e-16,
+   "misalignment (Prop. 3)": 0.061982389471072784,
+   "two-point difference": -4.953914622035634e-16
+  },
+  "budget_residual_rel": 1.2634650759114453e-15,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 53,
+    "area_share": 0.7915420760358821,
+    "flux_share": 0.8319502074688794,
+    "sin_area_weighted": 0.14584067727941233,
+    "rel_defect": 0.13713564521925678
+   },
+   "gap": {
+    "n": 30,
+    "area_share": 0.20845792396411789,
+    "flux_share": 0.1680497925311206,
+    "sin_area_weighted": 0.17712144970613924,
+    "rel_defect": 0.18630873729032613
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06198238947107293,
+   "no correction (S.n > 0)": -0.06198238947107293,
+   "|S|": -0.05011425528115443,
+   "|Sigma| counted": 0.24505402701489332
+  },
+  "cells_disconnected": 0,
+  "wall": 4.125449180603027,
+  "N": 32,
+  "mode": "scaled",
+  "porosity": 0.27734375
+ },
+ "tube_N48_r1": {
+  "tag": "tube_N48_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 31104,
+  "n_cells": 2770,
+  "n_faces": 9824,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.2812500000000025,
+  "D_dressed": 0.2758010836880451,
+  "err": -0.019373924664737197,
+  "contrib_rel": {
+   "radical": 0.01937392466473903,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": -4.715176439576405e-16,
+   "outlet box": -2.3428583645178417e-17
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 4.0363611331921924e-17,
+   "misalignment (Prop. 3)": 0.019373924664737772,
+   "two-point difference": 1.2542072790740846e-15
+  },
+  "budget_residual_rel": -1.3723590165505285e-15,
+  "classes": {
+   "radical": {
+    "n": 9824,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.239660127747063,
+    "rel_defect": 0.2793811065098217
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.019373924664737197,
+   "no correction (S.n > 0)": -0.019373924664737197,
+   "|S|": 0.023367939947244176,
+   "|Sigma| counted": 0.3570716749571212
+  },
+  "cells_disconnected": 0,
+  "wall": 12.102272748947144,
+  "N": 48,
+  "mode": "r1",
+  "porosity": 0.28125
+ },
+ "tube_N48_scaled": {
+  "tag": "tube_N48_scaled",
+  "rmin": 3,
+  "axis": 0,
+  "n_vox": 31104,
+  "n_cells": 11,
+  "n_faces": 29,
+  "gap_voxel_fraction": 0.40837191358024694,
+  "D_vox": 0.2812500000000025,
+  "D_dressed": 0.26656657323988775,
+  "err": -0.05220773959151859,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.0465450378903683,
+   "gap": 0.005662701701142391,
+   "corrected": -0.0,
+   "inlet box": 1.78884334311393e-15,
+   "outlet box": 2.1006243179486037e-15
+  },
+  "mech_rel": {
+   "sub-face gradient variation": -7.228526690964217e-17,
+   "misalignment (Prop. 3)": 0.052207739591509844,
+   "two-point difference": 9.336251471489928e-16
+  },
+  "budget_residual_rel": 4.0646498512665094e-15,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 18,
+    "area_share": 0.7777362719462084,
+    "flux_share": 0.8758012820512819,
+    "sin_area_weighted": 0.1407251765628459,
+    "rel_defect": 0.1128528174876632
+   },
+   "gap": {
+    "n": 11,
+    "area_share": 0.22226372805379155,
+    "flux_share": 0.12419871794871816,
+    "sin_area_weighted": 0.10278141041758122,
+    "rel_defect": 0.1768589698884594
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.05220773959151859,
+   "no correction (S.n > 0)": -0.05220773959151859,
+   "|S|": -0.04723820738928475,
+   "|Sigma| counted": 0.13853945706534776
+  },
+  "cells_disconnected": 0,
+  "wall": 11.133136510848999,
+  "N": 48,
+  "mode": "scaled",
+  "porosity": 0.28125
+ },
+ "tube_N64_r1": {
+  "tag": "tube_N64_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 74240,
+  "n_cells": 5901,
+  "n_faces": 21595,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.2832031250000002,
+  "D_dressed": 0.2774199990626918,
+  "err": -0.02042041710277176,
+  "contrib_rel": {
+   "radical": 0.020420417096398604,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": -5.325843745691546e-13,
+   "outlet box": 4.940406463095464e-13
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 2.894953520830937e-13,
+   "misalignment (Prop. 3)": 0.020420417102924384,
+   "two-point difference": -6.815264854442663e-12
+  },
+  "budget_residual_rel": 6.411643629815376e-12,
+  "classes": {
+   "radical": {
+    "n": 21595,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.24007809219871623,
+    "rel_defect": 0.28085191587638414
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.02042041710277176,
+   "no correction (S.n > 0)": -0.02042041710277176,
+   "|S|": 0.02549285274157498,
+   "|Sigma| counted": 0.37788517405513233
+  },
+  "cells_disconnected": 0,
+  "wall": 5.87411093711853,
+  "N": 64,
+  "mode": "r1",
+  "porosity": 0.283203125
+ },
+ "tube_N64_scaled": {
+  "tag": "tube_N64_scaled",
+  "rmin": 4,
+  "axis": 0,
+  "n_vox": 74240,
+  "n_cells": 20,
+  "n_faces": 49,
+  "gap_voxel_fraction": 0.3896282327586207,
+  "D_vox": 0.2832031249999998,
+  "D_dressed": 0.2644049044539193,
+  "err": -0.06637716496271184,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.054691731961396546,
+   "gap": 0.011685432975019215,
+   "corrected": -0.0,
+   "inlet box": 4.574895525734118e-12,
+   "outlet box": 3.1100688227877043e-12
+  },
+  "mech_rel": {
+   "sub-face gradient variation": -4.12055762896909e-12,
+   "misalignment (Prop. 3)": 0.06637716496253665,
+   "two-point difference": -2.2000336964637126e-11
+  },
+  "budget_residual_rel": 1.8611135621132908e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 26,
+    "area_share": 0.70676500508647,
+    "flux_share": 0.7950270959279901,
+    "sin_area_weighted": 0.13532828577618547,
+    "rel_defect": 0.12782262980804068
+   },
+   "gap": {
+    "n": 23,
+    "area_share": 0.29323499491353,
+    "flux_share": 0.20497290407200994,
+    "sin_area_weighted": 0.09425649213838828,
+    "rel_defect": 0.13287010042121009
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06637716496271184,
+   "no correction (S.n > 0)": -0.06637716496271184,
+   "|S|": -0.061050751922861024,
+   "|Sigma| counted": 0.21964959825751418
+  },
+  "cells_disconnected": 0,
+  "wall": 5.140373945236206,
+  "N": 64,
+  "mode": "scaled",
+  "porosity": 0.283203125
+ },
+ "tube_N96_r1": {
+  "tag": "tube_N96_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 250368,
+  "n_cells": 15849,
+  "n_faces": 59931,
+  "gap_voxel_fraction": 0.004145897239263804,
+  "D_vox": 0.28298611111111194,
+  "D_dressed": 0.278560504092358,
+  "err": -0.01563895486381761,
+  "contrib_rel": {
+   "radical": 0.016703686805647783,
+   "mixed": -0.00046137369489244394,
+   "gap": -0.0005776400686518538,
+   "corrected": -2.571810846638438e-05,
+   "inlet box": -5.696903599488138e-13,
+   "outlet box": 7.001182028805297e-12
+  },
+  "mech_rel": {
+   "sub-face gradient variation": -1.3495090474134103e-12,
+   "misalignment (Prop. 3)": 0.015638954864522422,
+   "two-point difference": 7.046419838268746e-11
+  },
+  "budget_residual_rel": -7.625103002993835e-11,
+  "classes": {
+   "radical": {
+    "n": 57995,
+    "area_share": 0.9418026824741847,
+    "flux_share": 0.9452283625490111,
+    "sin_area_weighted": 0.23867423358297443,
+    "rel_defect": 0.28110743950196415
+   },
+   "mixed": {
+    "n": 1318,
+    "area_share": 0.05121581476924332,
+    "flux_share": 0.04830595078990983,
+    "sin_area_weighted": 0.21745981888316654,
+    "rel_defect": 0.2257846430718921
+   },
+   "gap": {
+    "n": 609,
+    "area_share": 0.006913523177637437,
+    "flux_share": 0.006465686661023984,
+    "sin_area_weighted": 0.43032449180764876,
+    "rel_defect": 0.5476356229026034
+   },
+   "corrected": {
+    "n": 9,
+    "area_share": 6.797957893448808e-05,
+    "flux_share": 5.4966676325335215e-14,
+    "sin_area_weighted": 0.9446175865626802,
+    "rel_defect": 874591029.8642114
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.01563895486381761,
+   "no correction (S.n > 0)": -0.015641780722565723,
+   "|S|": 0.027809647146091576,
+   "|Sigma| counted": 0.4008107341095104
+  },
+  "cells_disconnected": 0,
+  "wall": 11.41409420967102,
+  "N": 96,
+  "mode": "r1",
+  "porosity": 0.2829861111111111
+ },
+ "tube_N96_scaled": {
+  "tag": "tube_N96_scaled",
+  "rmin": 6,
+  "axis": 0,
+  "n_vox": 250368,
+  "n_cells": 17,
+  "n_faces": 47,
+  "gap_voxel_fraction": 0.40437675741308793,
+  "D_vox": 0.2829861111111108,
+  "D_dressed": 0.2700758264841688,
+  "err": -0.04562161929520625,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.03047279551975753,
+   "gap": 0.015148823746020192,
+   "corrected": -0.0,
+   "inlet box": 8.561383880322975e-11,
+   "outlet box": 3.2668677735774655e-11
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 1.5893349230787915e-11,
+   "misalignment (Prop. 3)": 0.04562161929009608,
+   "two-point difference": -4.021169826768195e-11
+  },
+  "budget_residual_rel": -8.885393647844449e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 21,
+    "area_share": 0.6247915177507744,
+    "flux_share": 0.6654044229333798,
+    "sin_area_weighted": 0.10138251655895629,
+    "rel_defect": 0.08705390300394467
+   },
+   "gap": {
+    "n": 26,
+    "area_share": 0.37520848224922565,
+    "flux_share": 0.33459557706662035,
+    "sin_area_weighted": 0.08565722525808978,
+    "rel_defect": 0.09565793897471943
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.04562161929520625,
+   "no correction (S.n > 0)": -0.04562161929520625,
+   "|S|": -0.04192890184214715,
+   "|Sigma| counted": 0.21030402543410842
+  },
+  "cells_disconnected": 0,
+  "wall": 244.68524861335754,
+  "N": 96,
+  "mode": "scaled",
+  "porosity": 0.2829861111111111
+ },
+ "tube_N128_r1": {
+  "tag": "tube_N128_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 592384,
+  "n_cells": 32967,
+  "n_faces": 126809,
+  "gap_voxel_fraction": 0.003757697709593777,
+  "D_vox": 0.282470703125,
+  "D_dressed": 0.27888520974223724,
+  "err": -0.012693328345545596,
+  "contrib_rel": {
+   "radical": 0.013313431540618627,
+   "mixed": -0.0002789557369497761,
+   "gap": -0.00029742743116858864,
+   "corrected": -4.371998804075966e-05,
+   "inlet box": -8.50747838524487e-12,
+   "outlet box": -1.492168537774984e-11
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 3.2090763424655816e-12,
+   "misalignment (Prop. 3)": 0.012693328347223117,
+   "two-point difference": 3.40273080506023e-11
+  },
+  "budget_residual_rel": -1.5484729795337404e-11,
+  "classes": {
+   "radical": {
+    "n": 122481,
+    "area_share": 0.9389191172950807,
+    "flux_share": 0.9410066734098563,
+    "sin_area_weighted": 0.2410843701947521,
+    "rel_defect": 0.28449483585982316
+   },
+   "mixed": {
+    "n": 2939,
+    "area_share": 0.05415263838138852,
+    "flux_share": 0.05264476847200926,
+    "sin_area_weighted": 0.22326662150183066,
+    "rel_defect": 0.2186282683018488
+   },
+   "gap": {
+    "n": 1357,
+    "area_share": 0.006826123725487067,
+    "flux_share": 0.006329995082555786,
+    "sin_area_weighted": 0.4419837280995644,
+    "rel_defect": 0.5848543883961034
+   },
+   "corrected": {
+    "n": 32,
+    "area_share": 0.00010212059804375229,
+    "flux_share": 1.8563035578593225e-05,
+    "sin_area_weighted": 0.9556821267037332,
+    "rel_defect": 4.648865135629467
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.012693328345545596,
+   "no correction (S.n > 0)": -0.012707550639124876,
+   "|S|": 0.029977311930702077,
+   "|Sigma| counted": 0.4199893265585273
+  },
+  "cells_disconnected": 0,
+  "wall": 36.16366147994995,
+  "N": 128,
+  "mode": "r1",
+  "porosity": 0.282470703125
+ },
+ "tube_N128_scaled": {
+  "tag": "tube_N128_scaled",
+  "rmin": 8,
+  "axis": 0,
+  "n_vox": 592384,
+  "n_cells": 17,
+  "n_faces": 38,
+  "gap_voxel_fraction": 0.3960437824114088,
+  "D_vox": 0.28247070312500006,
+  "D_dressed": 0.26390227158162916,
+  "err": -0.06573577839381783,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.04456886820149884,
+   "gap": 0.021166910334152616,
+   "corrected": -0.0,
+   "inlet box": -7.558506308320621e-12,
+   "outlet box": -8.822304412456064e-11
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 8.193256775824568e-12,
+   "misalignment (Prop. 3)": 0.06573577839913196,
+   "two-point difference": 1.283262359781539e-10
+  },
+  "budget_residual_rel": -4.605211093864832e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 19,
+    "area_share": 0.6228652272038266,
+    "flux_share": 0.7078783806525896,
+    "sin_area_weighted": 0.12222763329889487,
+    "rel_defect": 0.11855289802488939
+   },
+   "gap": {
+    "n": 19,
+    "area_share": 0.3771347727961734,
+    "flux_share": 0.2921216193474102,
+    "sin_area_weighted": 0.10840295300422473,
+    "rel_defect": 0.13569678930905416
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06573577839381783,
+   "no correction (S.n > 0)": -0.06573577839381783,
+   "|S|": -0.06087494949449235,
+   "|Sigma| counted": 0.1973911204285146
+  },
+  "cells_disconnected": 0,
+  "wall": 13.138868808746338,
+  "N": 128,
+  "mode": "scaled",
+  "porosity": 0.282470703125
+ },
+ "SC_N16_r1": {
+  "tag": "SC_N16_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 2528,
+  "n_cells": 460,
+  "n_faces": 1417,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.47823651803697165,
+  "D_dressed": 0.44796764472192274,
+  "err": -0.06329268504900931,
+  "contrib_rel": {
+   "radical": 0.06870818850653891,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": -0.0034657974448167703,
+   "outlet box": -0.0019497060127107147
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.00286103728571959,
+   "misalignment (Prop. 3)": 0.05234709600082917,
+   "two-point difference": 0.013500055219990155
+  },
+  "budget_residual_rel": -2.1183629266306593e-15,
+  "classes": {
+   "radical": {
+    "n": 1417,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.2505494994076123,
+    "rel_defect": 0.3197919471457516
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06329268504900931,
+   "no correction (S.n > 0)": -0.06329268504900931,
+   "|S|": 0.00525796320144134,
+   "|Sigma| counted": 0.20109060249601485
+  },
+  "cells_disconnected": 0,
+  "wall": 1.6379878520965576,
+  "N": 16,
+  "mode": "r1",
+  "porosity": 0.6171875
+ },
+ "SC_N24_r1": {
+  "tag": "SC_N24_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 8592,
+  "n_cells": 1306,
+  "n_faces": 4353,
+  "gap_voxel_fraction": 0.020833333333333332,
+  "D_vox": 0.49263248036621377,
+  "D_dressed": 0.4619827241166781,
+  "err": -0.06221627170573729,
+  "contrib_rel": {
+   "radical": 0.06224435025358458,
+   "mixed": 0.0016220982734039785,
+   "gap": -0.00036232942693254557,
+   "corrected": -0.0,
+   "inlet box": -0.0008090058050978407,
+   "outlet box": -0.0004788415892262367
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0015873980118590921,
+   "misalignment (Prop. 3)": 0.052131460236039096,
+   "two-point difference": 0.00978526085215784
+  },
+  "budget_residual_rel": 5.345384929908072e-15,
+  "classes": {
+   "radical": {
+    "n": 4169,
+    "area_share": 0.9257211017132942,
+    "flux_share": 0.9219264698685903,
+    "sin_area_weighted": 0.2544258623806562,
+    "rel_defect": 0.3115854540654743
+   },
+   "mixed": {
+    "n": 112,
+    "area_share": 0.06104966384732162,
+    "flux_share": 0.06740111376094628,
+    "sin_area_weighted": 0.24363197212651017,
+    "rel_defect": 0.2427254260735984
+   },
+   "gap": {
+    "n": 72,
+    "area_share": 0.013229234439384082,
+    "flux_share": 0.01067241637046353,
+    "sin_area_weighted": 0.4460741038602596,
+    "rel_defect": 0.44741337138684933
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06221627170573729,
+   "no correction (S.n > 0)": -0.06221627170573729,
+   "|S|": 0.00875933185566069,
+   "|Sigma| counted": 0.22196242064006633
+  },
+  "cells_disconnected": 0,
+  "wall": 1.6740479469299316,
+  "N": 24,
+  "mode": "r1",
+  "porosity": 0.6215277777777778
+ },
+ "SC_N32_r1": {
+  "tag": "SC_N32_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 20200,
+  "n_cells": 2696,
+  "n_faces": 9431,
+  "gap_voxel_fraction": 0.02524752475247525,
+  "D_vox": 0.4942940420479174,
+  "D_dressed": 0.4677095665695281,
+  "err": -0.053782714774887275,
+  "contrib_rel": {
+   "radical": 0.05300927131827315,
+   "mixed": 0.001099242028295542,
+   "gap": 0.0008849227796808047,
+   "corrected": -2.701625205408483e-05,
+   "inlet box": -0.000677091816941508,
+   "outlet box": -0.0005066132823635373
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.00019150312626255611,
+   "misalignment (Prop. 3)": 0.043758341359566064,
+   "two-point difference": 0.011016575388366793
+  },
+  "budget_residual_rel": -3.1164333688611876e-15,
+  "classes": {
+   "radical": {
+    "n": 8974,
+    "area_share": 0.9093586698337293,
+    "flux_share": 0.9221926103814203,
+    "sin_area_weighted": 0.25319691815413725,
+    "rel_defect": 0.2980569166153148
+   },
+   "mixed": {
+    "n": 298,
+    "area_share": 0.07496437054631828,
+    "flux_share": 0.06337816641554925,
+    "sin_area_weighted": 0.26073715708883477,
+    "rel_defect": 0.30332188285708594
+   },
+   "gap": {
+    "n": 156,
+    "area_share": 0.015534441805225653,
+    "flux_share": 0.014354935206200552,
+    "sin_area_weighted": 0.374585639232306,
+    "rel_defect": 0.4652573739054792
+   },
+   "corrected": {
+    "n": 3,
+    "area_share": 0.00014251781472684086,
+    "flux_share": 7.42879968298219e-05,
+    "sin_area_weighted": 0.9486832980505137,
+    "rel_defect": 1.586028050767816
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.05378271477488683,
+   "no correction (S.n > 0)": -0.05378449205827218,
+   "|S|": 0.008289433803317703,
+   "|Sigma| counted": 0.26427667057279014
+  },
+  "cells_disconnected": 0,
+  "wall": 2.2421655654907227,
+  "N": 32,
+  "mode": "r1",
+  "porosity": 0.616455078125
+ },
+ "SC_N32_scaled": {
+  "tag": "SC_N32_scaled",
+  "rmin": 2,
+  "axis": 0,
+  "n_vox": 20200,
+  "n_cells": 137,
+  "n_faces": 437,
+  "gap_voxel_fraction": 0.39841584158415844,
+  "D_vox": 0.4942940420479174,
+  "D_dressed": 0.4861358309276217,
+  "err": -0.016504773325802802,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.014087792957372992,
+   "gap": 0.006400944965857821,
+   "corrected": -0.0,
+   "inlet box": -0.002588374869370099,
+   "outlet box": -0.0013955897280540678
+  },
+  "mech_rel": {
+   "sub-face gradient variation": -0.0016959500918901907,
+   "misalignment (Prop. 3)": -0.002670230310224827,
+   "two-point difference": 0.02485491832534583
+  },
+  "budget_residual_rel": -3.895541711076484e-15,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 253,
+    "area_share": 0.7483436143477268,
+    "flux_share": 0.7416147963652043,
+    "sin_area_weighted": 0.11005573123565485,
+    "rel_defect": 0.12090842284109851
+   },
+   "gap": {
+    "n": 184,
+    "area_share": 0.2516563856522733,
+    "flux_share": 0.25838520363479567,
+    "sin_area_weighted": 0.13413490919372945,
+    "rel_defect": 0.1487081677399346
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.016504773325802802,
+   "no correction (S.n > 0)": -0.016504773325802802,
+   "|S|": -0.005083435342316922,
+   "|Sigma| counted": 0.3700708269240145
+  },
+  "cells_disconnected": 0,
+  "wall": 2.090965747833252,
+  "N": 32,
+  "mode": "scaled",
+  "porosity": 0.616455078125
+ },
+ "SC_N48_r1": {
+  "tag": "SC_N48_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 68424,
+  "n_cells": 8413,
+  "n_faces": 30320,
+  "gap_voxel_fraction": 0.00023383608090728398,
+  "D_vox": 0.5008037458732729,
+  "D_dressed": 0.4750772744895172,
+  "err": -0.051370365329227674,
+  "contrib_rel": {
+   "radical": 0.05136464534742207,
+   "mixed": 0.0004120978033622626,
+   "gap": -3.756929078577466e-05,
+   "corrected": -0.0,
+   "inlet box": -0.000139739626312657,
+   "outlet box": -0.00022906887519880522
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0010543747514574022,
+   "misalignment (Prop. 3)": 0.04188976474945155,
+   "two-point difference": 0.008795034359089609
+  },
+  "budget_residual_rel": -2.925942575111202e-11,
+  "classes": {
+   "radical": {
+    "n": 30307,
+    "area_share": 0.9991527651991001,
+    "flux_share": 0.9981194003850935,
+    "sin_area_weighted": 0.24919759017374182,
+    "rel_defect": 0.2925025510390881
+   },
+   "mixed": {
+    "n": 7,
+    "area_share": 0.0007011598352274387,
+    "flux_share": 0.0017306730574726847,
+    "sin_area_weighted": 0.19677578061201076,
+    "rel_defect": 0.18517365192368873
+   },
+   "gap": {
+    "n": 6,
+    "area_share": 0.00014607496567238307,
+    "flux_share": 0.00014992655743386498,
+    "sin_area_weighted": 0.463697632802036,
+    "rel_defect": 1.1236156103245467
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.05137036532922812,
+   "no correction (S.n > 0)": -0.051370365329227896,
+   "|S|": 0.00645499432469232,
+   "|Sigma| counted": 0.2945792185278664
+  },
+  "cells_disconnected": 0,
+  "wall": 2.3547024726867676,
+  "N": 48,
+  "mode": "r1",
+  "porosity": 0.6187065972222222
+ },
+ "SC_N48_scaled": {
+  "tag": "SC_N48_scaled",
+  "rmin": 3,
+  "axis": 0,
+  "n_vox": 68424,
+  "n_cells": 112,
+  "n_faces": 355,
+  "gap_voxel_fraction": 0.488001286098445,
+  "D_vox": 0.5008037458732743,
+  "D_dressed": 0.47960946887872896,
+  "err": -0.042320524095896817,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.01684371976073119,
+   "gap": 0.028840657029702732,
+   "corrected": -0.0,
+   "inlet box": -0.002532877521958431,
+   "outlet box": -0.0008309752130440641
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0014330656148588505,
+   "misalignment (Prop. 3)": 0.00604769947719876,
+   "two-point difference": 0.038203611698376314
+  },
+  "budget_residual_rel": 4.0465392331012174e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 166,
+    "area_share": 0.6346473029045643,
+    "flux_share": 0.623652390950682,
+    "sin_area_weighted": 0.05935743958917385,
+    "rel_defect": 0.08513096503921302
+   },
+   "gap": {
+    "n": 189,
+    "area_share": 0.36535269709543566,
+    "flux_share": 0.3763476090493181,
+    "sin_area_weighted": 0.07135441589126451,
+    "rel_defect": 0.10193778598623157
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.042320524095896817,
+   "no correction (S.n > 0)": -0.042320524095896817,
+   "|S|": -0.0383804521652541,
+   "|Sigma| counted": 0.3185223255685379
+  },
+  "cells_disconnected": 0,
+  "wall": 2.0554935932159424,
+  "N": 48,
+  "mode": "scaled",
+  "porosity": 0.6187065972222222
+ },
+ "SC_N64_r1": {
+  "tag": "SC_N64_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 162120,
+  "n_cells": 17754,
+  "n_faces": 67010,
+  "gap_voxel_fraction": 0.006778929188255613,
+  "D_vox": 0.5029703545497397,
+  "D_dressed": 0.4827449861594677,
+  "err": -0.040211849878066475,
+  "contrib_rel": {
+   "radical": 0.0417970788588667,
+   "mixed": -0.0002624779796874225,
+   "gap": -0.0009205868541385378,
+   "corrected": -9.314585742785341e-05,
+   "inlet box": -8.171322361498702e-05,
+   "outlet box": -0.000227305053530333
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.00031433429398958484,
+   "misalignment (Prop. 3)": 0.03388045499215441,
+   "two-point difference": 0.00632607888146888
+  },
+  "budget_residual_rel": -1.240109299115011e-11,
+  "classes": {
+   "radical": {
+    "n": 64864,
+    "area_share": 0.9456737624770829,
+    "flux_share": 0.9464782916571519,
+    "sin_area_weighted": 0.24651221893040232,
+    "rel_defect": 0.29204340951622176
+   },
+   "mixed": {
+    "n": 1426,
+    "area_share": 0.047304695457323284,
+    "flux_share": 0.046404133342324246,
+    "sin_area_weighted": 0.24282149014466625,
+    "rel_defect": 0.2371176703253299
+   },
+   "gap": {
+    "n": 704,
+    "area_share": 0.006919688327561621,
+    "flux_share": 0.007058368844197023,
+    "sin_area_weighted": 0.44713797957624285,
+    "rel_defect": 0.5022635183650322
+   },
+   "corrected": {
+    "n": 16,
+    "area_share": 0.00010185373803218578,
+    "flux_share": 5.9206156326767905e-05,
+    "sin_area_weighted": 0.9507742379483606,
+    "rel_defect": 2.1502371610047217
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.04021184987806714,
+   "no correction (S.n > 0)": -0.04021700070005596,
+   "|S|": 0.01764294765015384,
+   "|Sigma| counted": 0.31948179508167596
+  },
+  "cells_disconnected": 0,
+  "wall": 3.8843212127685547,
+  "N": 64,
+  "mode": "r1",
+  "porosity": 0.618438720703125
+ },
+ "SC_N64_scaled": {
+  "tag": "SC_N64_scaled",
+  "rmin": 4,
+  "axis": 0,
+  "n_vox": 162120,
+  "n_cells": 102,
+  "n_faces": 340,
+  "gap_voxel_fraction": 0.560140636565507,
+  "D_vox": 0.5029703545497353,
+  "D_dressed": 0.4802937062223378,
+  "err": -0.045085457069727,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.014392965720168157,
+   "gap": 0.03531489612604844,
+   "corrected": -0.0,
+   "inlet box": -0.003205297922497701,
+   "outlet box": -0.0014171068264698565
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.001516406309457607,
+   "misalignment (Prop. 3)": 0.003569310212252699,
+   "two-point difference": 0.04462214532450628
+  },
+  "budget_residual_rel": -2.7522027124693428e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 134,
+    "area_share": 0.5609532809639124,
+    "flux_share": 0.5988339787361985,
+    "sin_area_weighted": 0.04075984763806214,
+    "rel_defect": 0.06301520023235335
+   },
+   "gap": {
+    "n": 206,
+    "area_share": 0.43904671903608766,
+    "flux_share": 0.40116602126380146,
+    "sin_area_weighted": 0.0560280129974878,
+    "rel_defect": 0.10785275979111661
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.045085457069727,
+   "no correction (S.n > 0)": -0.045085457069727,
+   "|S|": -0.042273945281654735,
+   "|Sigma| counted": 0.2714684185898206
+  },
+  "cells_disconnected": 0,
+  "wall": 3.4134554862976074,
+  "N": 64,
+  "mode": "scaled",
+  "porosity": 0.618438720703125
+ },
+ "SC_N96_r1": {
+  "tag": "SC_N96_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 547264,
+  "n_cells": 51869,
+  "n_faces": 200173,
+  "gap_voxel_fraction": 0.006431996257747632,
+  "D_vox": 0.505833549016669,
+  "D_dressed": 0.48887454534246505,
+  "err": -0.03352684634534808,
+  "contrib_rel": {
+   "radical": 0.03412766992122361,
+   "mixed": 0.0001455223734635361,
+   "gap": -0.0006151118211936144,
+   "corrected": -2.1745968614329084e-05,
+   "inlet box": -3.051218114350376e-05,
+   "outlet box": -7.897596696553327e-05
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.00020407280833063018,
+   "misalignment (Prop. 3)": 0.028645256804144138,
+   "two-point difference": 0.00478700489240444
+  },
+  "budget_residual_rel": -1.1422111814360337e-11,
+  "classes": {
+   "radical": {
+    "n": 193474,
+    "area_share": 0.941072264533439,
+    "flux_share": 0.9444533727651135,
+    "sin_area_weighted": 0.24177919990109464,
+    "rel_defect": 0.28509831368930266
+   },
+   "mixed": {
+    "n": 4500,
+    "area_share": 0.05161899694575572,
+    "flux_share": 0.04876756619033879,
+    "sin_area_weighted": 0.22534463885011038,
+    "rel_defect": 0.22772898649118858
+   },
+   "gap": {
+    "n": 2174,
+    "area_share": 0.007244807681599673,
+    "flux_share": 0.00673456363561047,
+    "sin_area_weighted": 0.43003516828141,
+    "rel_defect": 0.5346653009215684
+   },
+   "corrected": {
+    "n": 25,
+    "area_share": 6.393083920569026e-05,
+    "flux_share": 4.4497408937058205e-05,
+    "sin_area_weighted": 0.8601148551278724,
+    "rel_defect": 1.1764649808124676
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.03352684634534886,
+   "no correction (S.n > 0)": -0.03354463172159805,
+   "|S|": 0.019239579999831946,
+   "|Sigma| counted": 0.34157207887759977
+  },
+  "cells_disconnected": 0,
+  "wall": 10.278059959411621,
+  "N": 96,
+  "mode": "r1",
+  "porosity": 0.6185619212962963
+ },
+ "SC_N96_scaled": {
+  "tag": "SC_N96_scaled",
+  "rmin": 6,
+  "axis": 0,
+  "n_vox": 547264,
+  "n_cells": 103,
+  "n_faces": 341,
+  "gap_voxel_fraction": 0.6026634311776401,
+  "D_vox": 0.5058335490166631,
+  "D_dressed": 0.48184437008620545,
+  "err": -0.047425045209224415,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.014355178773880489,
+   "gap": 0.03982862779386459,
+   "corrected": -0.0,
+   "inlet box": -0.004983011012997243,
+   "outlet box": -0.0017757503165933184
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.002240881540246044,
+   "misalignment (Prop. 3)": 0.006794116515334277,
+   "two-point difference": 0.045148808512164754
+  },
+  "budget_residual_rel": -2.8930154548148047e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 120,
+    "area_share": 0.5300438232250316,
+    "flux_share": 0.5138375238565693,
+    "sin_area_weighted": 0.0316450453312694,
+    "rel_defect": 0.06247682794845488
+   },
+   "gap": {
+    "n": 221,
+    "area_share": 0.46995617677496837,
+    "flux_share": 0.4861624761434307,
+    "sin_area_weighted": 0.045840437376291454,
+    "rel_defect": 0.09203679401779045
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.047425045209224415,
+   "no correction (S.n > 0)": -0.047425045209224415,
+   "|S|": -0.04545951384780944,
+   "|Sigma| counted": 0.25620406378595884
+  },
+  "cells_disconnected": 0,
+  "wall": 10.2126145362854,
+  "N": 96,
+  "mode": "scaled",
+  "porosity": 0.6185619212962963
+ },
+ "SC_N128_r1": {
+  "tag": "SC_N128_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 1296824,
+  "n_cells": 111157,
+  "n_faces": 434168,
+  "gap_voxel_fraction": 0.005747888688056359,
+  "D_vox": 0.507033112760948,
+  "D_dressed": 0.4924909474700453,
+  "err": -0.02868089859401135,
+  "contrib_rel": {
+   "radical": 0.029555805404586452,
+   "mixed": -0.00013268138737895376,
+   "gap": -0.0006591354903869999,
+   "corrected": -1.9121450987142056e-05,
+   "inlet box": -1.1487899485643441e-05,
+   "outlet box": -5.2480527949767656e-05
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.00016001196598917152,
+   "misalignment (Prop. 3)": 0.024202273904784754,
+   "two-point difference": 0.004382581205059415
+  },
+  "budget_residual_rel": -5.4386564073537926e-11,
+  "classes": {
+   "radical": {
+    "n": 419485,
+    "area_share": 0.9391616741733989,
+    "flux_share": 0.9419369098419209,
+    "sin_area_weighted": 0.24168690144354177,
+    "rel_defect": 0.2842171703268974
+   },
+   "mixed": {
+    "n": 10120,
+    "area_share": 0.05413483580626811,
+    "flux_share": 0.05174320180176236,
+    "sin_area_weighted": 0.220783727631588,
+    "rel_defect": 0.22337522634075568
+   },
+   "gap": {
+    "n": 4495,
+    "area_share": 0.006623697743098907,
+    "flux_share": 0.006275938397018433,
+    "sin_area_weighted": 0.4403463766760399,
+    "rel_defect": 0.5409455988135058
+   },
+   "corrected": {
+    "n": 68,
+    "area_share": 7.979227723404296e-05,
+    "flux_share": 4.3949959298213005e-05,
+    "sin_area_weighted": 0.8690291646043496,
+    "rel_defect": 1.2943494745193531
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.02868089859401135,
+   "no correction (S.n > 0)": -0.0286854912181993,
+   "|S|": 0.022169183396203662,
+   "|Sigma| counted": 0.36196390787850197
+  },
+  "cells_disconnected": 0,
+  "wall": 26.737402200698853,
+  "N": 128,
+  "mode": "r1",
+  "porosity": 0.6183738708496094
+ },
+ "SC_N128_scaled": {
+  "tag": "SC_N128_scaled",
+  "rmin": 8,
+  "axis": 0,
+  "n_vox": 1296824,
+  "n_cells": 2,
+  "n_faces": 1,
+  "gap_voxel_fraction": 0.993667606398401,
+  "D_vox": 0.5070331127609445,
+  "D_dressed": 0.48703527193092266,
+  "err": -0.03944089710655729,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": -0.0,
+   "gap": 0.08950400688819278,
+   "corrected": -0.0,
+   "inlet box": -0.025031555614000403,
+   "outlet box": -0.025031555434403985
+  },
+  "mech_rel": {
+   "sub-face gradient variation": -0.0,
+   "misalignment (Prop. 3)": -0.0,
+   "two-point difference": 0.08950400688819278
+  },
+  "budget_residual_rel": 1.2667689042321679e-09,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 1,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.11105447370367749
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.03944089710655729,
+   "no correction (S.n > 0)": -0.03944089710655729,
+   "|S|": -0.03944089710655729,
+   "|Sigma| counted": -0.03944089710655729
+  },
+  "cells_disconnected": 0,
+  "wall": 14.407798051834106,
+  "N": 128,
+  "mode": "scaled",
+  "porosity": 0.6183738708496094
+ },
+ "BCC_N16_r1": {
+  "tag": "BCC_N16_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 1920,
+  "n_cells": 420,
+  "n_faces": 1258,
+  "gap_voxel_fraction": 0.017708333333333333,
+  "D_vox": 0.3053118965395333,
+  "D_dressed": 0.2865625419789285,
+  "err": -0.06141049455692282,
+  "contrib_rel": {
+   "radical": 0.06431374473821969,
+   "mixed": -0.0004827127463812322,
+   "gap": -0.0019068294011663266,
+   "corrected": 5.043803974249735e-05,
+   "inlet box": -0.0005982030087365557,
+   "outlet box": 3.405693525096745e-05
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.000590308369169487,
+   "misalignment (Prop. 3)": 0.05319789229584446,
+   "two-point difference": 0.008186439965400723
+  },
+  "budget_residual_rel": -6.249988438715834e-15,
+  "classes": {
+   "radical": {
+    "n": 1214,
+    "area_share": 0.9482758620689655,
+    "flux_share": 0.9740742543217823,
+    "sin_area_weighted": 0.27570865068712824,
+    "rel_defect": 0.3357915445380059
+   },
+   "mixed": {
+    "n": 22,
+    "area_share": 0.03490328006728343,
+    "flux_share": 0.022288996598694554,
+    "sin_area_weighted": 0.29623185514212885,
+    "rel_defect": 0.31327121384483114
+   },
+   "gap": {
+    "n": 21,
+    "area_share": 0.0159798149705635,
+    "flux_share": 0.0033253708254184855,
+    "sin_area_weighted": 0.38891524522675214,
+    "rel_defect": 1.3771140003110354
+   },
+   "corrected": {
+    "n": 1,
+    "area_share": 0.0008410428931875525,
+    "flux_share": 0.000311378254104505,
+    "sin_area_weighted": 0.9534625892455924,
+    "rel_defect": 0.36385515961996723
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06141049455692282,
+   "no correction (S.n > 0)": -0.061417836853036256,
+   "|S|": 0.03589505542774196,
+   "|Sigma| counted": 0.25579770376722677
+  },
+  "cells_disconnected": 0,
+  "wall": 1.4941558837890625,
+  "N": 16,
+  "mode": "r1",
+  "porosity": 0.46875
+ },
+ "BCC_N24_r1": {
+  "tag": "BCC_N24_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 6528,
+  "n_cells": 1229,
+  "n_faces": 3822,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.3295002167450801,
+  "D_dressed": 0.3092978058147936,
+  "err": -0.0613122841916558,
+  "contrib_rel": {
+   "radical": 0.06112933926422092,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": -4.1587079030706316e-05,
+   "outlet box": 0.00022453200647476668
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.004633000248875266,
+   "misalignment (Prop. 3)": 0.03703861844061668,
+   "two-point difference": 0.01945772057472899
+  },
+  "budget_residual_rel": -9.23430341539753e-15,
+  "classes": {
+   "radical": {
+    "n": 3822,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.2696799545433964,
+    "rel_defect": 0.319081979296087
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.0613122841916558,
+   "no correction (S.n > 0)": -0.0613122841916558,
+   "|S|": 0.00712259958474748,
+   "|Sigma| counted": 0.27449098504207137
+  },
+  "cells_disconnected": 0,
+  "wall": 1.5724217891693115,
+  "N": 24,
+  "mode": "r1",
+  "porosity": 0.4722222222222222
+ },
+ "BCC_N32_r1": {
+  "tag": "BCC_N32_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 15280,
+  "n_cells": 2497,
+  "n_faces": 8192,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.33148073093293845,
+  "D_dressed": 0.3116366132950233,
+  "err": -0.05986507143888797,
+  "contrib_rel": {
+   "radical": 0.05909710619112233,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": 0.0003405926726402953,
+   "outlet box": 0.0004273725751394105
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.00293325317001401,
+   "misalignment (Prop. 3)": 0.04001656693389699,
+   "two-point difference": 0.016147286087211277
+  },
+  "budget_residual_rel": -1.4066991738258873e-14,
+  "classes": {
+   "radical": {
+    "n": 8192,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.25736905741244,
+    "rel_defect": 0.3041942254542494
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.05986507143888797,
+   "no correction (S.n > 0)": -0.05986507143888797,
+   "|S|": 0.011261016539785507,
+   "|Sigma| counted": 0.26680400401107507
+  },
+  "cells_disconnected": 0,
+  "wall": 1.831578016281128,
+  "N": 32,
+  "mode": "r1",
+  "porosity": 0.46630859375
+ },
+ "BCC_N32_scaled": {
+  "tag": "BCC_N32_scaled",
+  "rmin": 2,
+  "axis": 0,
+  "n_vox": 15280,
+  "n_cells": 86,
+  "n_faces": 259,
+  "gap_voxel_fraction": 0.4720549738219895,
+  "D_vox": 0.33148073093293845,
+  "D_dressed": 0.31064174678115075,
+  "err": -0.06286635151653386,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.016919823310751415,
+   "gap": 0.03672077148128418,
+   "corrected": -0.0,
+   "inlet box": 0.005120034004031497,
+   "outlet box": 0.004105722720470849
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.004091108097954993,
+   "misalignment (Prop. 3)": -0.0029995147247639667,
+   "two-point difference": 0.052549001418844554
+  },
+  "budget_residual_rel": -4.0505400317754346e-15,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 121,
+    "area_share": 0.6317880794701987,
+    "flux_share": 0.6281868081133515,
+    "sin_area_weighted": 0.09094259545486118,
+    "rel_defect": 0.10070252049669534
+   },
+   "gap": {
+    "n": 138,
+    "area_share": 0.36821192052980134,
+    "flux_share": 0.37181319188664846,
+    "sin_area_weighted": 0.11492257288321533,
+    "rel_defect": 0.1451883007308658
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06286635151653386,
+   "no correction (S.n > 0)": -0.06286635151653386,
+   "|S|": -0.05354665353031374,
+   "|Sigma| counted": 0.3318286721360797
+  },
+  "cells_disconnected": 0,
+  "wall": 1.7235419750213623,
+  "N": 32,
+  "mode": "scaled",
+  "porosity": 0.46630859375
+ },
+ "BCC_N48_r1": {
+  "tag": "BCC_N48_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 51664,
+  "n_cells": 6620,
+  "n_faces": 23050,
+  "gap_voxel_fraction": 0.008768194487457416,
+  "D_vox": 0.34365031347810104,
+  "D_dressed": 0.32705774806853427,
+  "err": -0.048283283206212224,
+  "contrib_rel": {
+   "radical": 0.0484930268782644,
+   "mixed": 0.00014179719126393452,
+   "gap": -0.0007656746090469551,
+   "corrected": 0.00010194661751318108,
+   "inlet box": 7.656475198496378e-05,
+   "outlet box": 0.00023562237624034547
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0016110754849203391,
+   "misalignment (Prop. 3)": 0.028947115574031835,
+   "two-point difference": 0.01741290501904235
+  },
+  "budget_residual_rel": -7.622377591376477e-15,
+  "classes": {
+   "radical": {
+    "n": 22223,
+    "area_share": 0.9382444256279989,
+    "flux_share": 0.9415499236121051,
+    "sin_area_weighted": 0.24935761032866172,
+    "rel_defect": 0.2963095109155754
+   },
+   "mixed": {
+    "n": 552,
+    "area_share": 0.053589236993132,
+    "flux_share": 0.05072737720535038,
+    "sin_area_weighted": 0.2483592979959794,
+    "rel_defect": 0.2436342541693462
+   },
+   "gap": {
+    "n": 269,
+    "area_share": 0.008053438705428545,
+    "flux_share": 0.007575560395762368,
+    "sin_area_weighted": 0.43712636232017615,
+    "rel_defect": 0.507346943264336
+   },
+   "corrected": {
+    "n": 6,
+    "area_share": 0.00011289867344058707,
+    "flux_share": 0.00014713878678206354,
+    "sin_area_weighted": 0.9605021279638667,
+    "rel_defect": 0.6072954428751582
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.048283283206212224,
+   "no correction (S.n > 0)": -0.048308364409778815,
+   "|S|": 0.013894212990795296,
+   "|Sigma| counted": 0.30879022124364086
+  },
+  "cells_disconnected": 0,
+  "wall": 5.330236911773682,
+  "N": 48,
+  "mode": "r1",
+  "porosity": 0.4671585648148148
+ },
+ "BCC_N48_scaled": {
+  "tag": "BCC_N48_scaled",
+  "rmin": 3,
+  "axis": 0,
+  "n_vox": 51664,
+  "n_cells": 81,
+  "n_faces": 246,
+  "gap_voxel_fraction": 0.5293434499845153,
+  "D_vox": 0.34365031347810104,
+  "D_dressed": 0.31538116381158177,
+  "err": -0.08226138186927834,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.026955361906883076,
+   "gap": 0.048102796591618105,
+   "corrected": -0.0,
+   "inlet box": 0.003740457222972335,
+   "outlet box": 0.003462766147801556
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.004309550696568447,
+   "misalignment (Prop. 3)": 0.0038627456911521744,
+   "two-point difference": 0.06688586211078054
+  },
+  "budget_residual_rel": 3.271060052458249e-15,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 108,
+    "area_share": 0.6302661596958175,
+    "flux_share": 0.6392028465139549,
+    "sin_area_weighted": 0.06340812129853544,
+    "rel_defect": 0.08401953909950988
+   },
+   "gap": {
+    "n": 138,
+    "area_share": 0.3697338403041825,
+    "flux_share": 0.360797153486045,
+    "sin_area_weighted": 0.07170167880297529,
+    "rel_defect": 0.14277966602337294
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.08226138186927834,
+   "no correction (S.n > 0)": -0.08226138186927834,
+   "|S|": -0.07890019312657026,
+   "|Sigma| counted": 0.28056033870963826
+  },
+  "cells_disconnected": 0,
+  "wall": 4.926156759262085,
+  "N": 48,
+  "mode": "scaled",
+  "porosity": 0.4671585648148148
+ },
+ "BCC_N64_r1": {
+  "tag": "BCC_N64_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 121504,
+  "n_cells": 13657,
+  "n_faces": 48799,
+  "gap_voxel_fraction": 0.007382473005003951,
+  "D_vox": 0.34482868620070184,
+  "D_dressed": 0.3302901236768886,
+  "err": -0.04216169682400295,
+  "contrib_rel": {
+   "radical": 0.041785922945671565,
+   "mixed": 0.0006018438662744575,
+   "gap": -0.0004460872644881043,
+   "corrected": -2.151084911738587e-05,
+   "inlet box": 9.984569306412157e-05,
+   "outlet box": 0.00014168239920530064
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0019771313160442372,
+   "misalignment (Prop. 3)": 0.02185152732396962,
+   "two-point difference": 0.018091510058326668
+  },
+  "budget_residual_rel": 3.3393018374067653e-11,
+  "classes": {
+   "radical": {
+    "n": 47193,
+    "area_share": 0.9448371667721741,
+    "flux_share": 0.9493874884640807,
+    "sin_area_weighted": 0.24400871399484036,
+    "rel_defect": 0.28728351579449546
+   },
+   "mixed": {
+    "n": 1045,
+    "area_share": 0.04716184849124288,
+    "flux_share": 0.04321421984730372,
+    "sin_area_weighted": 0.24333595680566697,
+    "rel_defect": 0.24663224950503296
+   },
+   "gap": {
+    "n": 546,
+    "area_share": 0.007851515790954491,
+    "flux_share": 0.007285786601734797,
+    "sin_area_weighted": 0.4169942333277033,
+    "rel_defect": 0.44446525374692547
+   },
+   "corrected": {
+    "n": 15,
+    "area_share": 0.00014946894562847295,
+    "flux_share": 0.00011250508688077514,
+    "sin_area_weighted": 0.9462099414236661,
+    "rel_defect": 1.0861596580141675
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.04216169682400028,
+   "no correction (S.n > 0)": -0.042188322195225725,
+   "|S|": 0.01324547609173421,
+   "|Sigma| counted": 0.32594894538861574
+  },
+  "cells_disconnected": 0,
+  "wall": 2.9224724769592285,
+  "N": 64,
+  "mode": "r1",
+  "porosity": 0.4635009765625
+ },
+ "BCC_N64_scaled": {
+  "tag": "BCC_N64_scaled",
+  "rmin": 4,
+  "axis": 0,
+  "n_vox": 121504,
+  "n_cells": 78,
+  "n_faces": 235,
+  "gap_voxel_fraction": 0.5347972083223598,
+  "D_vox": 0.34482868620070134,
+  "D_dressed": 0.31963203486089914,
+  "err": -0.0730700557932612,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.03175242486527302,
+   "gap": 0.03672857396228631,
+   "corrected": -0.0,
+   "inlet box": 0.001607938332605948,
+   "outlet box": 0.002981118542877098
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0024726039603220006,
+   "misalignment (Prop. 3)": -0.001764451108183615,
+   "two-point difference": 0.06777284597542092
+  },
+  "budget_residual_rel": 9.021881279664445e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 96,
+    "area_share": 0.657950930404846,
+    "flux_share": 0.643614706816351,
+    "sin_area_weighted": 0.04949486568576502,
+    "rel_defect": 0.08726365028603511
+   },
+   "gap": {
+    "n": 139,
+    "area_share": 0.3420490695951541,
+    "flux_share": 0.35638529318364875,
+    "sin_area_weighted": 0.05265785804205801,
+    "rel_defect": 0.11147787441682776
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.0730700557932612,
+   "no correction (S.n > 0)": -0.0730700557932612,
+   "|S|": -0.0713980010453974,
+   "|Sigma| counted": 0.2871905200488476
+  },
+  "cells_disconnected": 0,
+  "wall": 2.4011127948760986,
+  "N": 64,
+  "mode": "scaled",
+  "porosity": 0.4635009765625
+ },
+ "BCC_N96_r1": {
+  "tag": "BCC_N96_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 410768,
+  "n_cells": 38307,
+  "n_faces": 141020,
+  "gap_voxel_fraction": 0.005764811280333424,
+  "D_vox": 0.35062080683647046,
+  "D_dressed": 0.33708101176255134,
+  "err": -0.03861663315444386,
+  "contrib_rel": {
+   "radical": 0.03819621253567324,
+   "mixed": 0.0005388327424422534,
+   "gap": -0.0003220047561079055,
+   "corrected": 1.7334765211244247e-05,
+   "inlet box": 6.889149633730692e-05,
+   "outlet box": 0.00011736635820361128
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.001245903546387577,
+   "misalignment (Prop. 3)": 0.019930317609261318,
+   "two-point difference": 0.017254154131569926
+  },
+  "budget_residual_rel": 1.2684147948890144e-11,
+  "classes": {
+   "radical": {
+    "n": 136442,
+    "area_share": 0.942885617908617,
+    "flux_share": 0.9443277884677436,
+    "sin_area_weighted": 0.24329114820539702,
+    "rel_defect": 0.28431957801387986
+   },
+   "mixed": {
+    "n": 3065,
+    "area_share": 0.05019401788031043,
+    "flux_share": 0.04864007739911358,
+    "sin_area_weighted": 0.22242711315838812,
+    "rel_defect": 0.2295499687745025
+   },
+   "gap": {
+    "n": 1479,
+    "area_share": 0.006808317410893308,
+    "flux_share": 0.006927552604976322,
+    "sin_area_weighted": 0.4445099182478685,
+    "rel_defect": 0.4807876068115741
+   },
+   "corrected": {
+    "n": 34,
+    "area_share": 0.00011204680017927488,
+    "flux_share": 0.00010458152816671606,
+    "sin_area_weighted": 0.9400669587309001,
+    "rel_defect": 0.8467682942627041
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.03861663315444386,
+   "no correction (S.n > 0)": -0.0386298517528052,
+   "|S|": 0.012799255399721154,
+   "|Sigma| counted": 0.3474904894881663
+  },
+  "cells_disconnected": 0,
+  "wall": 7.6767895221710205,
+  "N": 96,
+  "mode": "r1",
+  "porosity": 0.46428313078703703
+ },
+ "BCC_N96_scaled": {
+  "tag": "BCC_N96_scaled",
+  "rmin": 6,
+  "axis": 0,
+  "n_vox": 410768,
+  "n_cells": 73,
+  "n_faces": 216,
+  "gap_voxel_fraction": 0.5569883729988704,
+  "D_vox": 0.35062080683646824,
+  "D_dressed": 0.32217767300199485,
+  "err": -0.08112220746710974,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.028212838681468566,
+   "gap": 0.04863353151455759,
+   "corrected": -0.0,
+   "inlet box": 0.0009593060790648453,
+   "outlet box": 0.003316531178563451
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0017207257356897988,
+   "misalignment (Prop. 3)": 0.004087594494012214,
+   "two-point difference": 0.07103804996632417
+  },
+  "budget_residual_rel": 1.3455292159000607e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 78,
+    "area_share": 0.5867825336419632,
+    "flux_share": 0.5630861036916331,
+    "sin_area_weighted": 0.04056194065628726,
+    "rel_defect": 0.08239962172870721
+   },
+   "gap": {
+    "n": 138,
+    "area_share": 0.4132174663580368,
+    "flux_share": 0.43691389630836663,
+    "sin_area_weighted": 0.03717598274295508,
+    "rel_defect": 0.1072143953898911
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.08112220746710974,
+   "no correction (S.n > 0)": -0.08112220746710974,
+   "|S|": -0.07995586994155968,
+   "|Sigma| counted": 0.2678094290395614
+  },
+  "cells_disconnected": 0,
+  "wall": 5.477127313613892,
+  "N": 96,
+  "mode": "scaled",
+  "porosity": 0.46428313078703703
+ },
+ "BCC_N128_r1": {
+  "tag": "BCC_N128_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 972944,
+  "n_cells": 79966,
+  "n_faces": 299971,
+  "gap_voxel_fraction": 0.0050979295827920205,
+  "D_vox": 0.3525646205622463,
+  "D_dressed": 0.3397685037967104,
+  "err": -0.036294386955587066,
+  "contrib_rel": {
+   "radical": 0.0356022668149707,
+   "mixed": 0.0009025370757824064,
+   "gap": -0.00039321513324423545,
+   "corrected": -1.4955071047434984e-05,
+   "inlet box": 5.73103476591341e-05,
+   "outlet box": 0.00014044293362275352
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0009616183589056533,
+   "misalignment (Prop. 3)": 0.01849464513623066,
+   "two-point difference": 0.016640370191325204
+  },
+  "budget_residual_rel": -1.2156303165141557e-11,
+  "classes": {
+   "radical": {
+    "n": 290332,
+    "area_share": 0.9422929739217585,
+    "flux_share": 0.9452862136739759,
+    "sin_area_weighted": 0.24234346086969233,
+    "rel_defect": 0.28278777004134314
+   },
+   "mixed": {
+    "n": 6571,
+    "area_share": 0.05115152544090123,
+    "flux_share": 0.047987634245544857,
+    "sin_area_weighted": 0.2208268395363284,
+    "rel_defect": 0.23005792424291086
+   },
+   "gap": {
+    "n": 2993,
+    "area_share": 0.006436384397689419,
+    "flux_share": 0.0066006557365700744,
+    "sin_area_weighted": 0.43837092441454356,
+    "rel_defect": 0.4675241307148739
+   },
+   "corrected": {
+    "n": 75,
+    "area_share": 0.00011911623965092096,
+    "flux_share": 0.00012549634390903483,
+    "sin_area_weighted": 0.8997033929318259,
+    "rel_defect": 0.9269225432334025
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.036294386955587066,
+   "no correction (S.n > 0)": -0.03630415102733464,
+   "|S|": 0.011727405916182265,
+   "|Sigma| counted": 0.36203583127837624
+  },
+  "cells_disconnected": 0,
+  "wall": 19.243176698684692,
+  "N": 128,
+  "mode": "r1",
+  "porosity": 0.46393585205078125
+ },
+ "BCC_N128_scaled": {
+  "tag": "BCC_N128_scaled",
+  "rmin": 8,
+  "axis": 0,
+  "n_vox": 972944,
+  "n_cells": 77,
+  "n_faces": 234,
+  "gap_voxel_fraction": 0.550530143564275,
+  "D_vox": 0.3525646205622479,
+  "D_dressed": 0.326670194866179,
+  "err": -0.07344589951985003,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.0388390014165814,
+   "gap": 0.031241600672110875,
+   "corrected": -0.0,
+   "inlet box": 0.0010645817389853323,
+   "outlet box": 0.002300715704569655
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.003095020013057182,
+   "misalignment (Prop. 3)": 0.003906110876783869,
+   "two-point difference": 0.06307947119885121
+  },
+  "budget_residual_rel": -1.2397196101378004e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 69,
+    "area_share": 0.5078779004997295,
+    "flux_share": 0.5872224087266246,
+    "sin_area_weighted": 0.04036852436877797,
+    "rel_defect": 0.08762986950966803
+   },
+   "gap": {
+    "n": 165,
+    "area_share": 0.4921220995002705,
+    "flux_share": 0.41277759127337554,
+    "sin_area_weighted": 0.02958493806110012,
+    "rel_defect": 0.09171999701641104
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.07344589951985003,
+   "no correction (S.n > 0)": -0.07344589951985003,
+   "|S|": -0.07261325948731046,
+   "|Sigma| counted": 0.28006406528047867
+  },
+  "cells_disconnected": 0,
+  "wall": 11.766227006912231,
+  "N": 128,
+  "mode": "scaled",
+  "porosity": 0.46393585205078125
+ },
+ "FCC_N16_r1": {
+  "tag": "FCC_N16_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 1600,
+  "n_cells": 375,
+  "n_faces": 839,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.18011014013300752,
+  "D_dressed": 0.16279133282376967,
+  "err": -0.09615675883905417,
+  "contrib_rel": {
+   "radical": 0.09433224113364226,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": 0.0009509342103893823,
+   "outlet box": 0.0008735834950260004
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.03433648708354327,
+   "misalignment (Prop. 3)": 0.015384498159500777,
+   "two-point difference": 0.044611255890598306
+  },
+  "budget_residual_rel": -3.5251140870727473e-15,
+  "classes": {
+   "radical": {
+    "n": 839,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.22765210878739509,
+    "rel_defect": 0.3779783402554544
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.09615675883905417,
+   "no correction (S.n > 0)": -0.09615675883905417,
+   "|S|": -0.027883553964796026,
+   "|Sigma| counted": 0.20924667071966274
+  },
+  "cells_disconnected": 0,
+  "wall": 1.4571917057037354,
+  "N": 16,
+  "mode": "r1",
+  "porosity": 0.390625
+ },
+ "FCC_N24_r1": {
+  "tag": "FCC_N24_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 5792,
+  "n_cells": 1114,
+  "n_faces": 3343,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.2633789427771551,
+  "D_dressed": 0.24947411438259298,
+  "err": -0.05279400185886163,
+  "contrib_rel": {
+   "radical": 0.05301248226959202,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": 6.558402312150468e-06,
+   "outlet box": -0.00022503881303986362
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.004993297460117702,
+   "misalignment (Prop. 3)": 0.03297261094740384,
+   "two-point difference": 0.015046573862070426
+  },
+  "budget_residual_rel": -2.667498777094892e-15,
+  "classes": {
+   "radical": {
+    "n": 3343,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.25187334190196786,
+    "rel_defect": 0.3276336241228202
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.05279400185886163,
+   "no correction (S.n > 0)": -0.05279400185886163,
+   "|S|": 0.014312018345584931,
+   "|Sigma| counted": 0.2954056915048622
+  },
+  "cells_disconnected": 0,
+  "wall": 1.5469255447387695,
+  "N": 24,
+  "mode": "r1",
+  "porosity": 0.41898148148148145
+ },
+ "FCC_N32_r1": {
+  "tag": "FCC_N32_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 13184,
+  "n_cells": 2223,
+  "n_faces": 6887,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.2614269617753271,
+  "D_dressed": 0.24473470593529772,
+  "err": -0.06385055208794743,
+  "contrib_rel": {
+   "radical": 0.06277511300050322,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": 0.0007685123931980875,
+   "outlet box": 0.0003069266942444122
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0056202991246060855,
+   "misalignment (Prop. 3)": 0.02309071596725615,
+   "two-point difference": 0.03406409790864098
+  },
+  "budget_residual_rel": 1.7252547353611822e-15,
+  "classes": {
+   "radical": {
+    "n": 6887,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.252218569365125,
+    "rel_defect": 0.31002312144687444
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06385055208794743,
+   "no correction (S.n > 0)": -0.06385055208794743,
+   "|S|": 0.0006458701451492743,
+   "|Sigma| counted": 0.2759537279835842
+  },
+  "cells_disconnected": 0,
+  "wall": 1.6926517486572266,
+  "N": 32,
+  "mode": "r1",
+  "porosity": 0.40234375
+ },
+ "FCC_N32_scaled": {
+  "tag": "FCC_N32_scaled",
+  "rmin": 2,
+  "axis": 0,
+  "n_vox": 13184,
+  "n_cells": 58,
+  "n_faces": 164,
+  "gap_voxel_fraction": 0.5572663834951457,
+  "D_vox": 0.2614269617753271,
+  "D_dressed": 0.23139539397154757,
+  "err": -0.11487555682794859,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.01942108273348763,
+   "gap": 0.07822377591548546,
+   "corrected": -0.0,
+   "inlet box": 0.008428917104704692,
+   "outlet box": 0.00880178107426637
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0071132285258078,
+   "misalignment (Prop. 3)": 0.0011459691619629588,
+   "two-point difference": 0.08938566096120233
+  },
+  "budget_residual_rel": 4.406035170307019e-15,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 56,
+    "area_share": 0.48886713971127965,
+    "flux_share": 0.42172550176114604,
+    "sin_area_weighted": 0.09059243994016179,
+    "rel_defect": 0.13451989716643792
+   },
+   "gap": {
+    "n": 108,
+    "area_share": 0.5111328602887203,
+    "flux_share": 0.5782744982388538,
+    "sin_area_weighted": 0.10186565179174113,
+    "rel_defect": 0.1679312453778826
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.11487555682794859,
+   "no correction (S.n > 0)": -0.11487555682794859,
+   "|S|": -0.10791269993693631,
+   "|Sigma| counted": 0.30503692373943925
+  },
+  "cells_disconnected": 0,
+  "wall": 1.6597082614898682,
+  "N": 32,
+  "mode": "scaled",
+  "porosity": 0.40234375
+ },
+ "FCC_N48_r1": {
+  "tag": "FCC_N48_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 43968,
+  "n_cells": 6062,
+  "n_faces": 19721,
+  "gap_voxel_fraction": 0.008642649199417759,
+  "D_vox": 0.26894549230460935,
+  "D_dressed": 0.2514037516323095,
+  "err": -0.06522414829110412,
+  "contrib_rel": {
+   "radical": 0.06230925284740228,
+   "mixed": 0.0020924322102470632,
+   "gap": 0.00021349245719561798,
+   "corrected": -6.700737830791512e-05,
+   "inlet box": 0.0003113383471469612,
+   "outlet box": 0.0003646398074309961
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0037458206286043075,
+   "misalignment (Prop. 3)": 0.02603921100138405,
+   "two-point difference": 0.034763138506548684
+  },
+  "budget_residual_rel": -1.0836156481627293e-14,
+  "classes": {
+   "radical": {
+    "n": 19112,
+    "area_share": 0.9474995550809753,
+    "flux_share": 0.9490769823987585,
+    "sin_area_weighted": 0.252778618401217,
+    "rel_defect": 0.30281805302173753
+   },
+   "mixed": {
+    "n": 417,
+    "area_share": 0.04522601886456665,
+    "flux_share": 0.043553604478444495,
+    "sin_area_weighted": 0.23959259370077715,
+    "rel_defect": 0.2345002778225168
+   },
+   "gap": {
+    "n": 184,
+    "area_share": 0.007096458444563089,
+    "flux_share": 0.007231794108193915,
+    "sin_area_weighted": 0.4188881276674031,
+    "rel_defect": 0.4295314559232465
+   },
+   "corrected": {
+    "n": 8,
+    "area_share": 0.0001779676098949991,
+    "flux_share": 0.0001376190146032052,
+    "sin_area_weighted": 0.952343133949783,
+    "rel_defect": 1.2825165155909535
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06522414829110412,
+   "no correction (S.n > 0)": -0.06523491238122181,
+   "|S|": -0.00812034631016767,
+   "|Sigma| counted": 0.3125533467095045
+  },
+  "cells_disconnected": 0,
+  "wall": 3.8518919944763184,
+  "N": 48,
+  "mode": "r1",
+  "porosity": 0.3975694444444444
+ },
+ "FCC_N48_scaled": {
+  "tag": "FCC_N48_scaled",
+  "rmin": 3,
+  "axis": 0,
+  "n_vox": 43968,
+  "n_cells": 63,
+  "n_faces": 170,
+  "gap_voxel_fraction": 0.5978893740902474,
+  "D_vox": 0.26894549230460935,
+  "D_dressed": 0.23177934316426616,
+  "err": -0.13819212518441681,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.02945367034149329,
+   "gap": 0.09104741874127656,
+   "corrected": -0.0,
+   "inlet box": 0.007791887043491259,
+   "outlet box": 0.009899149058149969
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0071917558904332395,
+   "misalignment (Prop. 3)": 0.002534772069034268,
+   "two-point difference": 0.1107745611233023
+  },
+  "budget_residual_rel": 5.77928345686789e-15,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 54,
+    "area_share": 0.5185545923833642,
+    "flux_share": 0.4792619308375785,
+    "sin_area_weighted": 0.060618193698516495,
+    "rel_defect": 0.1365501862468845
+   },
+   "gap": {
+    "n": 116,
+    "area_share": 0.48144540761663585,
+    "flux_share": 0.5207380691624214,
+    "sin_area_weighted": 0.06631312038277272,
+    "rel_defect": 0.17160002214479855
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.13819212518441681,
+   "no correction (S.n > 0)": -0.13819212518441681,
+   "|S|": -0.1346411380174134,
+   "|Sigma| counted": 0.26285339632749793
+  },
+  "cells_disconnected": 0,
+  "wall": 3.675356149673462,
+  "N": 48,
+  "mode": "scaled",
+  "porosity": 0.3975694444444444
+ },
+ "FCC_N64_r1": {
+  "tag": "FCC_N64_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 104320,
+  "n_cells": 12851,
+  "n_faces": 43966,
+  "gap_voxel_fraction": 0.008512269938650306,
+  "D_vox": 0.2777876930106588,
+  "D_dressed": 0.26266606984824103,
+  "err": -0.054435900304040996,
+  "contrib_rel": {
+   "radical": 0.05201043342701167,
+   "mixed": 0.0024337561268715476,
+   "gap": -0.00041907290349189094,
+   "corrected": 4.7060180833559796e-05,
+   "inlet box": 2.9241522114263987e-05,
+   "outlet box": 0.00033448195547017577
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0033358519385559915,
+   "misalignment (Prop. 3)": 0.021346543372671844,
+   "two-point difference": 0.029389781519997066
+  },
+  "budget_residual_rel": -4.768302912565972e-12,
+  "classes": {
+   "radical": {
+    "n": 42426,
+    "area_share": 0.9418775429195198,
+    "flux_share": 0.9432063589300025,
+    "sin_area_weighted": 0.2486012122172035,
+    "rel_defect": 0.2959589014147263
+   },
+   "mixed": {
+    "n": 1015,
+    "area_share": 0.04997519102907611,
+    "flux_share": 0.04873498973505564,
+    "sin_area_weighted": 0.2358345983039361,
+    "rel_defect": 0.24861690380908433
+   },
+   "gap": {
+    "n": 512,
+    "area_share": 0.008018259402599981,
+    "flux_share": 0.007865111382429206,
+    "sin_area_weighted": 0.44569449563632396,
+    "rel_defect": 0.4667000490444238
+   },
+   "corrected": {
+    "n": 13,
+    "area_share": 0.0001290066488042076,
+    "flux_share": 0.0001935399525126771,
+    "sin_area_weighted": 0.9517171603280515,
+    "rel_defect": 0.9262538091728065
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.054435900304040996,
+   "no correction (S.n > 0)": -0.0544436557628557,
+   "|S|": 0.003534205734555318,
+   "|Sigma| counted": 0.31805392827566936
+  },
+  "cells_disconnected": 0,
+  "wall": 2.843759298324585,
+  "N": 64,
+  "mode": "r1",
+  "porosity": 0.39794921875
+ },
+ "FCC_N64_scaled": {
+  "tag": "FCC_N64_scaled",
+  "rmin": 4,
+  "axis": 0,
+  "n_vox": 104320,
+  "n_cells": 52,
+  "n_faces": 139,
+  "gap_voxel_fraction": 0.6352281441717792,
+  "D_vox": 0.27778769301065753,
+  "D_dressed": 0.23796485949833623,
+  "err": -0.14335708353643106,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.013366993828860332,
+   "gap": 0.10872345546554692,
+   "corrected": -0.0,
+   "inlet box": 0.01196959174448425,
+   "outlet box": 0.009297042510305683
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.006000712501031677,
+   "misalignment (Prop. 3)": -0.005103225836324488,
+   "two-point difference": 0.12119296262970011
+  },
+  "budget_residual_rel": -1.2766157081032107e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 28,
+    "area_share": 0.3731065159894205,
+    "flux_share": 0.3087519295288566,
+    "sin_area_weighted": 0.05694587046499962,
+    "rel_defect": 0.10709949952987977
+   },
+   "gap": {
+    "n": 111,
+    "area_share": 0.6268934840105794,
+    "flux_share": 0.6912480704711436,
+    "sin_area_weighted": 0.038330035023072806,
+    "rel_defect": 0.1570596525124401
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.14335708353643106,
+   "no correction (S.n > 0)": -0.14335708353643106,
+   "|S|": -0.1409557941853672,
+   "|Sigma| counted": 0.21989281313607223
+  },
+  "cells_disconnected": 0,
+  "wall": 2.5126912593841553,
+  "N": 64,
+  "mode": "scaled",
+  "porosity": 0.39794921875
+ },
+ "FCC_N96_r1": {
+  "tag": "FCC_N96_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 351360,
+  "n_cells": 35365,
+  "n_faces": 126191,
+  "gap_voxel_fraction": 0.0063524590163934426,
+  "D_vox": 0.2830820566260077,
+  "D_dressed": 0.269088486739477,
+  "err": -0.04943291020743945,
+  "contrib_rel": {
+   "radical": 0.04763497558322258,
+   "mixed": 0.0014870878542733328,
+   "gap": -0.0002587690390639891,
+   "corrected": -5.659152226115197e-05,
+   "inlet box": 0.0002504369758202244,
+   "outlet box": 0.00037577029033622917
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0028780406839375256,
+   "misalignment (Prop. 3)": 0.018576374349155263,
+   "two-point difference": 0.027352287843077985
+  },
+  "budget_residual_rel": 6.511220838786467e-11,
+  "classes": {
+   "radical": {
+    "n": 122159,
+    "area_share": 0.9448224163953188,
+    "flux_share": 0.9461012171926733,
+    "sin_area_weighted": 0.24487494172921404,
+    "rel_defect": 0.29155255546333547
+   },
+   "mixed": {
+    "n": 2706,
+    "area_share": 0.0481063661036688,
+    "flux_share": 0.0466777942843354,
+    "sin_area_weighted": 0.22596392154404205,
+    "rel_defect": 0.23789765749039848
+   },
+   "gap": {
+    "n": 1293,
+    "area_share": 0.006913930599664678,
+    "flux_share": 0.007128622211384228,
+    "sin_area_weighted": 0.45230212600394354,
+    "rel_defect": 0.46666332115135195
+   },
+   "corrected": {
+    "n": 33,
+    "area_share": 0.00015728690134764756,
+    "flux_share": 9.236631160717099e-05,
+    "sin_area_weighted": 0.8325360385841584,
+    "rel_defect": 1.1907440551311081
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.04943291020744023,
+   "no correction (S.n > 0)": -0.049439253683464246,
+   "|S|": 0.0032151798009647514,
+   "|Sigma| counted": 0.3312690912376608
+  },
+  "cells_disconnected": 0,
+  "wall": 7.207495450973511,
+  "N": 96,
+  "mode": "r1",
+  "porosity": 0.3971354166666667
+ },
+ "FCC_N96_scaled": {
+  "tag": "FCC_N96_scaled",
+  "rmin": 6,
+  "axis": 0,
+  "n_vox": 351360,
+  "n_cells": 44,
+  "n_faces": 132,
+  "gap_voxel_fraction": 0.6181665528233151,
+  "D_vox": 0.283082056626007,
+  "D_dressed": 0.23538065253801005,
+  "err": -0.16850733902579174,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.013648328023370673,
+   "gap": 0.13291514392049225,
+   "corrected": -0.0,
+   "inlet box": 0.010846967981228361,
+   "outlet box": 0.011096899203433907
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.001787571193928149,
+   "misalignment (Prop. 3)": 0.0023038148277157024,
+   "two-point difference": 0.14247208592221908
+  },
+  "budget_residual_rel": -1.0273341647063764e-10,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 18,
+    "area_share": 0.24217759296941815,
+    "flux_share": 0.1809067054141933,
+    "sin_area_weighted": 0.01864055275013407,
+    "rel_defect": 0.1210963198812217
+   },
+   "gap": {
+    "n": 114,
+    "area_share": 0.7578224070305819,
+    "flux_share": 0.8190932945858066,
+    "sin_area_weighted": 0.02945929371076484,
+    "rel_defect": 0.17565253787703636
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.16850733902579174,
+   "no correction (S.n > 0)": -0.16850733902579174,
+   "|S|": -0.16696080663462698,
+   "|Sigma| counted": 0.24271333099938097
+  },
+  "cells_disconnected": 0,
+  "wall": 5.712268352508545,
+  "N": 96,
+  "mode": "scaled",
+  "porosity": 0.3971354166666667
+ },
+ "FCC_N128_r1": {
+  "tag": "FCC_N128_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 835424,
+  "n_cells": 76382,
+  "n_faces": 280522,
+  "gap_voxel_fraction": 0.005595960853410962,
+  "D_vox": 0.2876875586050931,
+  "D_dressed": 0.2744893361635836,
+  "err": -0.045876931576407154,
+  "contrib_rel": {
+   "radical": 0.04442432957049698,
+   "mixed": 0.0010956657865238274,
+   "gap": -7.294888711154874e-05,
+   "corrected": 3.26086398273475e-06,
+   "inlet box": 0.00018334940935379733,
+   "outlet box": 0.00024327480846706324
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0021168141019497796,
+   "misalignment (Prop. 3)": 0.017344910784654513,
+   "two-point difference": 0.025988582447287727
+  },
+  "budget_residual_rel": 2.4694298828608223e-11,
+  "classes": {
+   "radical": {
+    "n": 271548,
+    "area_share": 0.9447643753472934,
+    "flux_share": 0.9474133130981109,
+    "sin_area_weighted": 0.24452336994694218,
+    "rel_defect": 0.28833799157752227
+   },
+   "mixed": {
+    "n": 5955,
+    "area_share": 0.048312042575572534,
+    "flux_share": 0.04536775303147503,
+    "sin_area_weighted": 0.22250523983018522,
+    "rel_defect": 0.2386216518391485
+   },
+   "gap": {
+    "n": 2948,
+    "area_share": 0.006809179540666387,
+    "flux_share": 0.0070946383691868516,
+    "sin_area_weighted": 0.445425401180065,
+    "rel_defect": 0.4605379498894609
+   },
+   "corrected": {
+    "n": 71,
+    "area_share": 0.00011440253646766568,
+    "flux_share": 0.00012429550122715306,
+    "sin_area_weighted": 0.9232039642416403,
+    "rel_defect": 1.0286967375768754
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.045876931576407154,
+   "no correction (S.n > 0)": -0.045881265205172994,
+   "|S|": 0.004328225108564565,
+   "|Sigma| counted": 0.3436398408652299
+  },
+  "cells_disconnected": 0,
+  "wall": 54.09631371498108,
+  "N": 128,
+  "mode": "r1",
+  "porosity": 0.3983612060546875
+ },
+ "FCC_N128_scaled": {
+  "tag": "FCC_N128_scaled",
+  "rmin": 8,
+  "axis": 0,
+  "n_vox": 835424,
+  "n_cells": 50,
+  "n_faces": 142,
+  "gap_voxel_fraction": 0.6424725648293561,
+  "D_vox": 0.2876875586050943,
+  "D_dressed": 0.2472149424892018,
+  "err": -0.14068253876577552,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.025470734035355387,
+   "gap": 0.08587651596926416,
+   "corrected": -0.0,
+   "inlet box": 0.0148545568633228,
+   "outlet box": 0.014480732011037093
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.005836798194749775,
+   "misalignment (Prop. 3)": 0.0005519583366684391,
+   "two-point difference": 0.10495849347320137
+  },
+  "budget_residual_rel": -1.13203892970562e-10,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 28,
+    "area_share": 0.42178627478955627,
+    "flux_share": 0.4196360851854488,
+    "sin_area_weighted": 0.024633450471610245,
+    "rel_defect": 0.09585708552641918
+   },
+   "gap": {
+    "n": 114,
+    "area_share": 0.5782137252104437,
+    "flux_share": 0.580363914814551,
+    "sin_area_weighted": 0.026862425002563268,
+    "rel_defect": 0.14515627964826383
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.14068253876577552,
+   "no correction (S.n > 0)": -0.14068253876577552,
+   "|S|": -0.13952393467009272,
+   "|Sigma| counted": 0.24204704256604304
+  },
+  "cells_disconnected": 0,
+  "wall": 37.01314830780029,
+  "N": 128,
+  "mode": "scaled",
+  "porosity": 0.3983612060546875
+ },
+ "random_N16_r1": {
+  "tag": "random_N16_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 2918,
+  "n_cells": 711,
+  "n_faces": 2090,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.49268205323918457,
+  "D_dressed": 0.44774323419220363,
+  "err": -0.09121261623297716,
+  "contrib_rel": {
+   "radical": 0.0938607822148359,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": -0.001638294189198282,
+   "outlet box": -0.0010098717926562328
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.015633722402719877,
+   "misalignment (Prop. 3)": 0.07050886387355668,
+   "two-point difference": 0.007718195938559374
+  },
+  "budget_residual_rel": -4.2955951546793295e-15,
+  "classes": {
+   "radical": {
+    "n": 2090,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.2805789131664786,
+    "rel_defect": 0.3761475923639917
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.09121261623297716,
+   "no correction (S.n > 0)": -0.09121261623297716,
+   "|S|": 0.0029266385793815797,
+   "|Sigma| counted": 0.20423405029432296
+  },
+  "cells_disconnected": 0,
+  "wall": 1.836568832397461,
+  "N": 16,
+  "mode": "r1",
+  "porosity": 0.71240234375
+ },
+ "random_N24_r1": {
+  "tag": "random_N24_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 9846,
+  "n_cells": 2039,
+  "n_faces": 6224,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.5262414136217315,
+  "D_dressed": 0.4852901357395891,
+  "err": -0.07781842481819312,
+  "contrib_rel": {
+   "radical": 0.07879744968859127,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": -0.0006619385515112303,
+   "outlet box": -0.0003170863188795396
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.006139807370144306,
+   "misalignment (Prop. 3)": 0.049241050641803986,
+   "two-point difference": 0.023416591676642944
+  },
+  "budget_residual_rel": -7.410398104469564e-15,
+  "classes": {
+   "radical": {
+    "n": 6224,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.25852254535633123,
+    "rel_defect": 0.3389078045578821
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.07781842481819323,
+   "no correction (S.n > 0)": -0.07781842481819323,
+   "|S|": -0.0013753079988756411,
+   "|Sigma| counted": 0.24627121529563434
+  },
+  "cells_disconnected": 0,
+  "wall": 1.9756989479064941,
+  "N": 24,
+  "mode": "r1",
+  "porosity": 0.7123119212962963
+ },
+ "random_N32_r1": {
+  "tag": "random_N32_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 23347,
+  "n_cells": 4294,
+  "n_faces": 13850,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.544757213712321,
+  "D_dressed": 0.5010903352235158,
+  "err": -0.08015842175128152,
+  "contrib_rel": {
+   "radical": 0.08082420783303672,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": -0.0005840105794818302,
+   "outlet box": -8.177550226684968e-05
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.005590747756884474,
+   "misalignment (Prop. 3)": 0.04821533864661542,
+   "two-point difference": 0.027018121429536857
+  },
+  "budget_residual_rel": -6.496170774640716e-15,
+  "classes": {
+   "radical": {
+    "n": 13850,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.263406741054102,
+    "rel_defect": 0.3340504394646468
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.08015842175128152,
+   "no correction (S.n > 0)": -0.08015842175128152,
+   "|S|": -0.003993639584964792,
+   "|Sigma| counted": 0.24909861320817117
+  },
+  "cells_disconnected": 0,
+  "wall": 2.7918589115142822,
+  "N": 32,
+  "mode": "r1",
+  "porosity": 0.712554931640625
+ },
+ "random_N32_scaled": {
+  "tag": "random_N32_scaled",
+  "rmin": 2,
+  "axis": 0,
+  "n_vox": 23347,
+  "n_cells": 153,
+  "n_faces": 601,
+  "gap_voxel_fraction": 0.5449094102025956,
+  "D_vox": 0.544757213712321,
+  "D_dressed": 0.5079948176916457,
+  "err": -0.06748400038643465,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.01968842828087666,
+   "gap": 0.0619175129934353,
+   "corrected": -0.0003061937311349335,
+   "inlet box": -0.007092984488495257,
+   "outlet box": -0.006722762668245973
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.014290334770196155,
+   "misalignment (Prop. 3)": -0.003940647745448199,
+   "two-point difference": 0.07095006051842905
+  },
+  "budget_residual_rel": -1.1718582573861684e-15,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 207,
+    "area_share": 0.5752256272934643,
+    "flux_share": 0.5335536384790132,
+    "sin_area_weighted": 0.10579358153141752,
+    "rel_defect": 0.16986156030935465
+   },
+   "gap": {
+    "n": 389,
+    "area_share": 0.42398095804819996,
+    "flux_share": 0.46559020907112886,
+    "sin_area_weighted": 0.16172776686158674,
+    "rel_defect": 0.22391499406633505
+   },
+   "corrected": {
+    "n": 5,
+    "area_share": 0.0007934146583358127,
+    "flux_share": 0.0008561524498580179,
+    "sin_area_weighted": 0.9276583576350081,
+    "rel_defect": 1.0551458899886843
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06748400038643465,
+   "no correction (S.n > 0)": -0.06754677242761997,
+   "|S|": -0.05280848420409956,
+   "|Sigma| counted": 0.30623769928800204
+  },
+  "cells_disconnected": 0,
+  "wall": 2.6416337490081787,
+  "N": 32,
+  "mode": "scaled",
+  "porosity": 0.712554931640625
+ },
+ "random_N48_r1": {
+  "tag": "random_N48_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 78712,
+  "n_cells": 11205,
+  "n_faces": 38728,
+  "gap_voxel_fraction": 0.010443134464884643,
+  "D_vox": 0.5643346312038324,
+  "D_dressed": 0.5249409093922819,
+  "err": -0.06980560758342313,
+  "contrib_rel": {
+   "radical": 0.06805093366440657,
+   "mixed": 0.0019737501687030912,
+   "gap": -0.0004557387527008853,
+   "corrected": -2.4538526606958602e-05,
+   "inlet box": -0.0001548400948890323,
+   "outlet box": 0.00041604112367758095
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.003931286672011273,
+   "misalignment (Prop. 3)": 0.03486517738074708,
+   "two-point difference": 0.030747942501043485
+  },
+  "budget_residual_rel": 8.327514234372463e-13,
+  "classes": {
+   "radical": {
+    "n": 37275,
+    "area_share": 0.937939246772047,
+    "flux_share": 0.9400391985557447,
+    "sin_area_weighted": 0.2554438349739645,
+    "rel_defect": 0.32510304182248734
+   },
+   "mixed": {
+    "n": 909,
+    "area_share": 0.05211422167223143,
+    "flux_share": 0.050084894117602904,
+    "sin_area_weighted": 0.23983855091275733,
+    "rel_defect": 0.24446599931331991
+   },
+   "gap": {
+    "n": 534,
+    "area_share": 0.009829788227602793,
+    "flux_share": 0.009806675667936336,
+    "sin_area_weighted": 0.44584788113750157,
+    "rel_defect": 0.4799188081035411
+   },
+   "corrected": {
+    "n": 10,
+    "area_share": 0.000116743328118798,
+    "flux_share": 6.923165871600904e-05,
+    "sin_area_weighted": 0.9511332376504212,
+    "rel_defect": 1.3542880364858427
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06980560758342291,
+   "no correction (S.n > 0)": -0.06981016908292281,
+   "|S|": -0.004139725614108025,
+   "|Sigma| counted": 0.2703963844927537
+  },
+  "cells_disconnected": 0,
+  "wall": 2.482217311859131,
+  "N": 48,
+  "mode": "r1",
+  "porosity": 0.7117784288194444
+ },
+ "random_N48_scaled": {
+  "tag": "random_N48_scaled",
+  "rmin": 3,
+  "axis": 0,
+  "n_vox": 78712,
+  "n_cells": 126,
+  "n_faces": 524,
+  "gap_voxel_fraction": 0.5926034149811973,
+  "D_vox": 0.5643346312038325,
+  "D_dressed": 0.5123779333775358,
+  "err": -0.09206717956589561,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.016816846311296988,
+   "gap": 0.08700338734398028,
+   "corrected": -0.0,
+   "inlet box": -0.006988385789017084,
+   "outlet box": -0.004764668311988872
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.011508552453624706,
+   "misalignment (Prop. 3)": 0.00046761774929131864,
+   "two-point difference": 0.09184406345236121
+  },
+  "budget_residual_rel": 1.1624350155272624e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 128,
+    "area_share": 0.4432596041909197,
+    "flux_share": 0.38539306532476764,
+    "sin_area_weighted": 0.0625864547847437,
+    "rel_defect": 0.12095432775056107
+   },
+   "gap": {
+    "n": 396,
+    "area_share": 0.5567403958090803,
+    "flux_share": 0.6146069346752324,
+    "sin_area_weighted": 0.07894866005613681,
+    "rel_defect": 0.18932695335216
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.09206717956589561,
+   "no correction (S.n > 0)": -0.09206717956589561,
+   "|S|": -0.08774805004194719,
+   "|Sigma| counted": 0.26694803056165384
+  },
+  "cells_disconnected": 0,
+  "wall": 2.10443115234375,
+  "N": 48,
+  "mode": "scaled",
+  "porosity": 0.7117784288194444
+ },
+ "random_N64_r1": {
+  "tag": "random_N64_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 186590,
+  "n_cells": 23613,
+  "n_faces": 83545,
+  "gap_voxel_fraction": 0.00831234256926952,
+  "D_vox": 0.5754459511329506,
+  "D_dressed": 0.5397452291217036,
+  "err": -0.06204009593074489,
+  "contrib_rel": {
+   "radical": 0.06056608659658429,
+   "mixed": 0.0017499749918032368,
+   "gap": -0.0004885828650834744,
+   "corrected": -1.2940094140207126e-05,
+   "inlet box": -0.0001696593985860002,
+   "outlet box": 0.00039521670349485514
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0030697256959333423,
+   "misalignment (Prop. 3)": 0.029580116081290825,
+   "two-point difference": 0.02916469685193969
+  },
+  "budget_residual_rel": -3.3278708688762367e-12,
+  "classes": {
+   "radical": {
+    "n": 80738,
+    "area_share": 0.9449116750523339,
+    "flux_share": 0.9472368677683105,
+    "sin_area_weighted": 0.2506979221238895,
+    "rel_defect": 0.3159206333991521
+   },
+   "mixed": {
+    "n": 1770,
+    "area_share": 0.04647880673441656,
+    "flux_share": 0.0442361816769177,
+    "sin_area_weighted": 0.24104800378784003,
+    "rel_defect": 0.2562508249942798
+   },
+   "gap": {
+    "n": 1015,
+    "area_share": 0.008483602041940578,
+    "flux_share": 0.008441325004162732,
+    "sin_area_weighted": 0.43731802696824607,
+    "rel_defect": 0.49205035113826995
+   },
+   "corrected": {
+    "n": 22,
+    "area_share": 0.00012591617130895105,
+    "flux_share": 8.562555060892672e-05,
+    "sin_area_weighted": 0.9461985561052244,
+    "rel_defect": 1.1948065079737948
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06204009593074489,
+   "no correction (S.n > 0)": -0.06204652101062269,
+   "|S|": -0.0018008218349914173,
+   "|Sigma| counted": 0.2924265072597454
+  },
+  "cells_disconnected": 0,
+  "wall": 4.068346738815308,
+  "N": 64,
+  "mode": "r1",
+  "porosity": 0.711822509765625
+ },
+ "random_N64_scaled": {
+  "tag": "random_N64_scaled",
+  "rmin": 4,
+  "axis": 0,
+  "n_vox": 186590,
+  "n_cells": 98,
+  "n_faces": 419,
+  "gap_voxel_fraction": 0.6490004823409614,
+  "D_vox": 0.5754459511329474,
+  "D_dressed": 0.5242040320378399,
+  "err": -0.08904731885630879,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.014265567608759413,
+   "gap": 0.08548768511017163,
+   "corrected": 6.86669071957501e-05,
+   "inlet box": -0.011471477120908605,
+   "outlet box": 0.0006968763819933193
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.008951942951807138,
+   "misalignment (Prop. 3)": -0.001143026463498165,
+   "two-point difference": 0.09201300313781781
+  },
+  "budget_residual_rel": -3.0902731255907345e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 74,
+    "area_share": 0.3506385181776346,
+    "flux_share": 0.2938305978323229,
+    "sin_area_weighted": 0.04704889008993022,
+    "rel_defect": 0.1275866636986897
+   },
+   "gap": {
+    "n": 344,
+    "area_share": 0.6493327197422918,
+    "flux_share": 0.7060371526290832,
+    "sin_area_weighted": 0.05728096453777629,
+    "rel_defect": 0.19111763407318533
+   },
+   "corrected": {
+    "n": 1,
+    "area_share": 2.8762080073630926e-05,
+    "flux_share": 0.00013224953859397384,
+    "sin_area_weighted": 0.9708391914381002,
+    "rel_defect": 0.9433771116532681
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.08904731885630879,
+   "no correction (S.n > 0)": -0.08904866794894606,
+   "|S|": -0.08649642585821438,
+   "|Sigma| counted": 0.2544498959122081
+  },
+  "cells_disconnected": 0,
+  "wall": 3.2151527404785156,
+  "N": 64,
+  "mode": "scaled",
+  "porosity": 0.711822509765625
+ },
+ "random_N96_r1": {
+  "tag": "random_N96_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 629661,
+  "n_cells": 66351,
+  "n_faces": 242694,
+  "gap_voxel_fraction": 0.006466971910281882,
+  "D_vox": 0.5866552670674812,
+  "D_dressed": 0.5549674166452911,
+  "err": -0.054014430963158944,
+  "contrib_rel": {
+   "radical": 0.05223851206718105,
+   "mixed": 0.0016979284773030246,
+   "gap": -0.00039219210391075617,
+   "corrected": -3.4698373052682226e-06,
+   "inlet box": -1.7426405149242777e-05,
+   "outlet box": 0.0004910787515891775
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0018936185052655157,
+   "misalignment (Prop. 3)": 0.025082174097367054,
+   "two-point difference": 0.026564986000635494
+  },
+  "budget_residual_rel": 1.3450936599673452e-11,
+  "classes": {
+   "radical": {
+    "n": 235162,
+    "area_share": 0.9460244278977935,
+    "flux_share": 0.9487606295026032,
+    "sin_area_weighted": 0.2481818420218057,
+    "rel_defect": 0.3086745622618486
+   },
+   "mixed": {
+    "n": 4994,
+    "area_share": 0.04700217393587414,
+    "flux_share": 0.044266159012186675,
+    "sin_area_weighted": 0.22894726158861545,
+    "rel_defect": 0.2542708276700359
+   },
+   "gap": {
+    "n": 2493,
+    "area_share": 0.006887630970009487,
+    "flux_share": 0.0069076698091943825,
+    "sin_area_weighted": 0.43797302076969646,
+    "rel_defect": 0.48594193491214815
+   },
+   "corrected": {
+    "n": 45,
+    "area_share": 8.576719632286273e-05,
+    "flux_share": 6.55416760158708e-05,
+    "sin_area_weighted": 0.9075709255181651,
+    "rel_defect": 1.0622061102108171
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.054014430963158944,
+   "no correction (S.n > 0)": -0.054019527332424766,
+   "|S|": 0.0013224892997125703,
+   "|Sigma| counted": 0.3147260871227382
+  },
+  "cells_disconnected": 0,
+  "wall": 11.153148412704468,
+  "N": 96,
+  "mode": "r1",
+  "porosity": 0.7117027000144676
+ },
+ "random_N96_scaled": {
+  "tag": "random_N96_scaled",
+  "rmin": 6,
+  "axis": 0,
+  "n_vox": 629661,
+  "n_cells": 89,
+  "n_faces": 389,
+  "gap_voxel_fraction": 0.6677227905174372,
+  "D_vox": 0.586655267067484,
+  "D_dressed": 0.5449909589441825,
+  "err": -0.07102008702925167,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.008032673488955505,
+   "gap": 0.08188197096717881,
+   "corrected": -0.0,
+   "inlet box": -0.01774376446536596,
+   "outlet box": -0.0011507928888233171
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.00665398216944396,
+   "misalignment (Prop. 3)": -0.0029542107548370983,
+   "two-point difference": 0.08621487304152747
+  },
+  "budget_residual_rel": -7.269340698465546e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 55,
+    "area_share": 0.31457030644411144,
+    "flux_share": 0.23619974231915158,
+    "sin_area_weighted": 0.04679554419794511,
+    "rel_defect": 0.16112122320177877
+   },
+   "gap": {
+    "n": 334,
+    "area_share": 0.6854296935558886,
+    "flux_share": 0.7638002576808485,
+    "sin_area_weighted": 0.04015829123327221,
+    "rel_defect": 0.1777664441989957
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.07102008702925167,
+   "no correction (S.n > 0)": -0.07102008702925167,
+   "|S|": -0.06970197933086408,
+   "|Sigma| counted": 0.26454008573281995
+  },
+  "cells_disconnected": 0,
+  "wall": 7.4603869915008545,
+  "N": 96,
+  "mode": "scaled",
+  "porosity": 0.7117027000144676
+ },
+ "random_N128_r1": {
+  "tag": "random_N128_r1",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 1492228,
+  "n_cells": 139192,
+  "n_faces": 519306,
+  "gap_voxel_fraction": 0.005966246444913244,
+  "D_vox": 0.5924537020319901,
+  "D_dressed": 0.5623992757766658,
+  "err": -0.050728733995996644,
+  "contrib_rel": {
+   "radical": 0.049088574525526764,
+   "mixed": 0.0016651318058647155,
+   "gap": -0.00041738515542710005,
+   "corrected": -1.8663156387366006e-05,
+   "inlet box": 8.41768998560665e-05,
+   "outlet box": 0.00032689906987492823
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0016849343695351205,
+   "misalignment (Prop. 3)": 0.022756992746542297,
+   "two-point difference": 0.025875730903499653
+  },
+  "budget_residual_rel": 6.688638487467406e-12,
+  "classes": {
+   "radical": {
+    "n": 502503,
+    "area_share": 0.943123446960698,
+    "flux_share": 0.9458789519397535,
+    "sin_area_weighted": 0.2454830949000191,
+    "rel_defect": 0.30252641646929945
+   },
+   "mixed": {
+    "n": 11237,
+    "area_share": 0.049788754550766326,
+    "flux_share": 0.04711970769074376,
+    "sin_area_weighted": 0.22629836477099258,
+    "rel_defect": 0.24716787088601738
+   },
+   "gap": {
+    "n": 5426,
+    "area_share": 0.006959381802071361,
+    "flux_share": 0.006909223564602674,
+    "sin_area_weighted": 0.4378708544277748,
+    "rel_defect": 0.4879802125410789
+   },
+   "corrected": {
+    "n": 140,
+    "area_share": 0.00012841668646423917,
+    "flux_share": 9.211680489994738e-05,
+    "sin_area_weighted": 0.904808188868029,
+    "rel_defect": 1.058466733406168
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.050728733995996644,
+   "no correction (S.n > 0)": -0.05073866721444875,
+   "|S|": 0.0016976294275483639,
+   "|Sigma| counted": 0.33185594184237055
+  },
+  "cells_disconnected": 0,
+  "wall": 27.843307495117188,
+  "N": 128,
+  "mode": "r1",
+  "porosity": 0.7115554809570312
+ },
+ "random_N128_scaled": {
+  "tag": "random_N128_scaled",
+  "rmin": 8,
+  "axis": 0,
+  "n_vox": 1492228,
+  "n_cells": 91,
+  "n_faces": 401,
+  "gap_voxel_fraction": 0.6717894316418135,
+  "D_vox": 0.5924537020319876,
+  "D_dressed": 0.5373848988212868,
+  "err": -0.09295039092814628,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.013850132266448344,
+   "gap": 0.09311150762509578,
+   "corrected": -0.0,
+   "inlet box": -0.01540526120014972,
+   "outlet box": 0.0013940120366765787
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.005310782552739512,
+   "misalignment (Prop. 3)": -0.004083445553940466,
+   "two-point difference": 0.10573430289274505
+  },
+  "budget_residual_rel": 2.000753050170016e-10,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 58,
+    "area_share": 0.3191162484453874,
+    "flux_share": 0.2834288689468687,
+    "sin_area_weighted": 0.04169171508287548,
+    "rel_defect": 0.1446991513544928
+   },
+   "gap": {
+    "n": 343,
+    "area_share": 0.6808837515546127,
+    "flux_share": 0.7165711310531315,
+    "sin_area_weighted": 0.03780136619698086,
+    "rel_defect": 0.18041585942611568
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.09295039092814628,
+   "no correction (S.n > 0)": -0.09295039092814628,
+   "|S|": -0.09194089830714391,
+   "|Sigma| counted": 0.21583665813017494
+  },
+  "cells_disconnected": 0,
+  "wall": 16.87941551208496,
+  "N": 128,
+  "mode": "scaled",
+  "porosity": 0.7115554809570312
+ }
+}

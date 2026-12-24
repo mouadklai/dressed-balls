@@ -1,0 +1,706 @@
+{
+ "soil_C_r1": {
+  "tag": "soil_C",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 349311,
+  "n_cells": 50071,
+  "n_faces": 159332,
+  "gap_voxel_fraction": 0.010930088087692628,
+  "D_vox": 0.020365923426207987,
+  "D_dressed": 0.018401672976566658,
+  "err": -0.0964478952677208,
+  "contrib_rel": {
+   "radical": 0.08969300464242688,
+   "mixed": 0.00541440636601487,
+   "gap": 0.0004413878058882666,
+   "corrected": 1.8026344594238737e-05,
+   "inlet box": -2.4876691936953423e-05,
+   "outlet box": 0.0009059468012486325
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.010534056689203056,
+   "misalignment (Prop. 3)": 0.03579710895126574,
+   "two-point difference": 0.049235659518455516
+  },
+  "budget_residual_rel": -5.151976036079673e-13,
+  "classes": {
+   "radical": {
+    "n": 153988,
+    "area_share": 0.9443740440117454,
+    "flux_share": 0.9492081692283745,
+    "sin_area_weighted": 0.25194884828565794,
+    "rel_defect": 0.32352941135597385
+   },
+   "mixed": {
+    "n": 3404,
+    "area_share": 0.04685877611173758,
+    "flux_share": 0.042351646368818614,
+    "sin_area_weighted": 0.24308653943661748,
+    "rel_defect": 0.2872527009442335
+   },
+   "gap": {
+    "n": 1885,
+    "area_share": 0.00857458662230509,
+    "flux_share": 0.008300112848038258,
+    "sin_area_weighted": 0.4446928047010732,
+    "rel_defect": 0.4120830907174829
+   },
+   "corrected": {
+    "n": 55,
+    "area_share": 0.00019259325421193074,
+    "flux_share": 0.00014007155476864085,
+    "sin_area_weighted": 0.9274741061743542,
+    "rel_defect": 0.9139293454082973
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.0964478952677208,
+   "no correction (S.n > 0)": -0.09645650819339513,
+   "|S|": -0.027701539937323605,
+   "|Sigma| counted": 0.25427544863250917
+  },
+  "cells_disconnected": 0,
+  "wall": 38.56023597717285
+ },
+ "soil_A_r1": {
+  "tag": "soil_A",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 54658,
+  "n_cells": 8321,
+  "n_faces": 26589,
+  "gap_voxel_fraction": 0.014124190420432508,
+  "D_vox": 0.014216977169178326,
+  "D_dressed": 0.013315231592381937,
+  "err": -0.06342737742811655,
+  "contrib_rel": {
+   "radical": 0.0568114251547822,
+   "mixed": 0.006632558890729851,
+   "gap": -0.00022158802017907536,
+   "corrected": -4.204466496130558e-05,
+   "inlet box": 0.0001272709751528774,
+   "outlet box": 0.00011975509313872471
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.004110466901414711,
+   "misalignment (Prop. 3)": 0.031441569963166834,
+   "two-point difference": 0.027628314495790108
+  },
+  "budget_residual_rel": -5.467538832718037e-13,
+  "classes": {
+   "radical": {
+    "n": 25479,
+    "area_share": 0.9298973243639674,
+    "flux_share": 0.908388920459419,
+    "sin_area_weighted": 0.2530298070978414,
+    "rel_defect": 0.3000288599122905
+   },
+   "mixed": {
+    "n": 734,
+    "area_share": 0.059750813481024394,
+    "flux_share": 0.08200182220361617,
+    "sin_area_weighted": 0.25471018556673813,
+    "rel_defect": 0.27403815418784355
+   },
+   "gap": {
+    "n": 368,
+    "area_share": 0.010098966499755535,
+    "flux_share": 0.009368115725468043,
+    "sin_area_weighted": 0.4429817377123419,
+    "rel_defect": 0.4973627759224543
+   },
+   "corrected": {
+    "n": 8,
+    "area_share": 0.0002528956552526428,
+    "flux_share": 0.0002411416114967811,
+    "sin_area_weighted": 0.7688117984766948,
+    "rel_defect": 1.0751653310736504
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06342737742811655,
+   "no correction (S.n > 0)": -0.06346202302559434,
+   "|S|": -0.0017536282364626343,
+   "|Sigma| counted": 0.28222664636666006
+  },
+  "cells_disconnected": 0,
+  "wall": 5.560345649719238
+ },
+ "soil_D_r1": {
+  "tag": "soil_D",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 51539,
+  "n_cells": 7775,
+  "n_faces": 24869,
+  "gap_voxel_fraction": 0.012437183492112768,
+  "D_vox": 0.0134579860198605,
+  "D_dressed": 0.012529611550228803,
+  "err": -0.06898316495957546,
+  "contrib_rel": {
+   "radical": 0.0656857458514426,
+   "mixed": 0.005017320526197376,
+   "gap": -0.001636521973240776,
+   "corrected": 6.399836587847631e-06,
+   "inlet box": -8.857716806033483e-06,
+   "outlet box": -8.092156426095176e-05
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.005621065297270202,
+   "misalignment (Prop. 3)": 0.033948735934399,
+   "two-point difference": 0.02950314300931786
+  },
+  "budget_residual_rel": -3.445958678917968e-13,
+  "classes": {
+   "radical": {
+    "n": 23931,
+    "area_share": 0.937140771827388,
+    "flux_share": 0.9435221386591239,
+    "sin_area_weighted": 0.25230303673090465,
+    "rel_defect": 0.3130658458564611
+   },
+   "mixed": {
+    "n": 592,
+    "area_share": 0.052367484718547574,
+    "flux_share": 0.04781900460555856,
+    "sin_area_weighted": 0.23712910316535474,
+    "rel_defect": 0.23602321010114627
+   },
+   "gap": {
+    "n": 339,
+    "area_share": 0.010345771371225254,
+    "flux_share": 0.008621388260228678,
+    "sin_area_weighted": 0.43005641388934585,
+    "rel_defect": 0.49646303772379885
+   },
+   "corrected": {
+    "n": 7,
+    "area_share": 0.00014597208283915702,
+    "flux_share": 3.7468475088976414e-05,
+    "sin_area_weighted": 0.9395135836723228,
+    "rel_defect": 0.3865824971830258
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06898316495957546,
+   "no correction (S.n > 0)": -0.06898562919639117,
+   "|S|": -0.00739103505172134,
+   "|Sigma| counted": 0.2766163154635197
+  },
+  "cells_disconnected": 0,
+  "wall": 5.602056980133057
+ },
+ "soil_G_r1": {
+  "tag": "soil_G",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 51128,
+  "n_cells": 7285,
+  "n_faces": 23675,
+  "gap_voxel_fraction": 0.0,
+  "D_vox": 0.0210885129939046,
+  "D_dressed": 0.019357619266021628,
+  "err": -0.08207756176944614,
+  "contrib_rel": {
+   "radical": 0.07946654225045602,
+   "mixed": -0.0,
+   "gap": -0.0,
+   "corrected": -0.0,
+   "inlet box": 0.00270406771478856,
+   "outlet box": -9.304819575961443e-05
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0033810361707643623,
+   "misalignment (Prop. 3)": 0.041841590648774914,
+   "two-point difference": 0.03424391543091647
+  },
+  "budget_residual_rel": -3.878519643179563e-14,
+  "classes": {
+   "radical": {
+    "n": 23675,
+    "area_share": 1.0,
+    "flux_share": 1.0,
+    "sin_area_weighted": 0.2505679052830351,
+    "rel_defect": 0.31271715771111996
+   },
+   "mixed": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "gap": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "corrected": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.08207756176944614,
+   "no correction (S.n > 0)": -0.08207756176944614,
+   "|S|": -0.02125132325315804,
+   "|Sigma| counted": 0.2551961295325651
+  },
+  "cells_disconnected": 0,
+  "wall": 7.889497995376587
+ },
+ "benth_LR_000_r1": {
+  "tag": "benth_LR_000",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 71687,
+  "n_cells": 11546,
+  "n_faces": 35119,
+  "gap_voxel_fraction": 0.01258247659966242,
+  "D_vox": 0.026083398696516512,
+  "D_dressed": 0.024682721254658795,
+  "err": -0.05369995904884817,
+  "contrib_rel": {
+   "radical": 0.056026976601404876,
+   "mixed": 0.000584673542834527,
+   "gap": -0.0006089767794725243,
+   "corrected": -0.0001338575956493125,
+   "inlet box": -0.0020220056262931466,
+   "outlet box": -0.00014685109388586648
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0073429336761101785,
+   "misalignment (Prop. 3)": 0.028757028724857657,
+   "two-point difference": 0.019768853368149666
+  },
+  "budget_residual_rel": -9.038274617821673e-14,
+  "classes": {
+   "radical": {
+    "n": 33854,
+    "area_share": 0.9404403755381503,
+    "flux_share": 0.944805950230112,
+    "sin_area_weighted": 0.25453740084748744,
+    "rel_defect": 0.3077446168842486
+   },
+   "mixed": {
+    "n": 814,
+    "area_share": 0.0504175527776337,
+    "flux_share": 0.04517466563808045,
+    "sin_area_weighted": 0.24940906975619298,
+    "rel_defect": 0.24416519593868302
+   },
+   "gap": {
+    "n": 437,
+    "area_share": 0.008947559520722029,
+    "flux_share": 0.009759118435127808,
+    "sin_area_weighted": 0.4638252469151426,
+    "rel_defect": 0.38424922457849675
+   },
+   "corrected": {
+    "n": 14,
+    "area_share": 0.00019451216349395715,
+    "flux_share": 0.00026026569667983944,
+    "sin_area_weighted": 0.9499925885039001,
+    "rel_defect": 1.091854122287848
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.05369995904884817,
+   "no correction (S.n > 0)": -0.05372828362384696,
+   "|S|": 0.01575246176352696,
+   "|Sigma| counted": 0.2902849188540739
+  },
+  "cells_disconnected": 0,
+  "wall": 6.502475738525391
+ },
+ "benth_HR_000_r1": {
+  "tag": "benth_HR_000",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 1898739,
+  "n_cells": 203231,
+  "n_faces": 717189,
+  "gap_voxel_fraction": 0.006709716290653955,
+  "D_vox": 0.02686065063599371,
+  "D_dressed": 0.02531478316683716,
+  "err": -0.05755137841244484,
+  "contrib_rel": {
+   "radical": 0.054360733947390015,
+   "mixed": 0.002819524478353098,
+   "gap": 0.0004502267725296442,
+   "corrected": -7.300710264215642e-06,
+   "inlet box": -7.338071776777976e-05,
+   "outlet box": 1.5746651417650565e-06
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.002672370816313843,
+   "misalignment (Prop. 3)": 0.027166698409860322,
+   "two-point difference": 0.02778411526183409
+  },
+  "budget_residual_rel": -2.293773132428788e-11,
+  "classes": {
+   "radical": {
+    "n": 694799,
+    "area_share": 0.9459339463803109,
+    "flux_share": 0.9465920831131406,
+    "sin_area_weighted": 0.24755155014407618,
+    "rel_defect": 0.2933609854093402
+   },
+   "mixed": {
+    "n": 14861,
+    "area_share": 0.04690815186630965,
+    "flux_share": 0.04535139156599252,
+    "sin_area_weighted": 0.2320947559910754,
+    "rel_defect": 0.2521359433480574
+   },
+   "gap": {
+    "n": 7355,
+    "area_share": 0.007038276056827562,
+    "flux_share": 0.0079533099415791,
+    "sin_area_weighted": 0.44218505987802953,
+    "rel_defect": 0.4235002764449572
+   },
+   "corrected": {
+    "n": 174,
+    "area_share": 0.0001196256965518637,
+    "flux_share": 0.0001032153792877877,
+    "sin_area_weighted": 0.9146482776107864,
+    "rel_defect": 0.9643215757278056
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.05755137841244484,
+   "no correction (S.n > 0)": -0.05755584463994412,
+   "|S|": -0.00040421150005243156,
+   "|Sigma| counted": 0.31226682022943586
+  },
+  "cells_disconnected": 0,
+  "wall": 89.48258543014526
+ },
+ "benth_HR_000_r2": {
+  "tag": "benth_HR_000",
+  "rmin": 2,
+  "axis": 0,
+  "n_vox": 1898739,
+  "n_cells": 6725,
+  "n_faces": 25487,
+  "gap_voxel_fraction": 0.3316490576113937,
+  "D_vox": 0.02686065063599377,
+  "D_dressed": 0.024964312128556074,
+  "err": -0.07059912781474353,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.04470764462148306,
+   "gap": 0.016388210465664105,
+   "corrected": 3.455610433172969e-05,
+   "inlet box": 0.00960593491266136,
+   "outlet box": -0.00013721823027355775
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0029890638939718927,
+   "misalignment (Prop. 3)": 0.012568601129676938,
+   "two-point difference": 0.045572746167830094
+  },
+  "budget_residual_rel": -5.912313968232087e-11,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 15019,
+    "area_share": 0.7689695834584112,
+    "flux_share": 0.7456132891620653,
+    "sin_area_weighted": 0.09608468095638675,
+    "rel_defect": 0.13464063285653913
+   },
+   "gap": {
+    "n": 10449,
+    "area_share": 0.2309830186158944,
+    "flux_share": 0.2543349281261241,
+    "sin_area_weighted": 0.12629505643753283,
+    "rel_defect": 0.1465576316170524
+   },
+   "corrected": {
+    "n": 19,
+    "area_share": 4.739792569441552e-05,
+    "flux_share": 5.178271181074197e-05,
+    "sin_area_weighted": 0.9386278991707203,
+    "rel_defect": 0.640611228292719
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.07059912781474353,
+   "no correction (S.n > 0)": -0.0706174005636735,
+   "|S|": -0.06288142213157377,
+   "|Sigma| counted": 0.3981486012200861
+  },
+  "cells_disconnected": 0,
+  "wall": 70.21448111534119
+ },
+ "benth_HR_000_r3": {
+  "tag": "benth_HR_000",
+  "rmin": 3,
+  "axis": 0,
+  "n_vox": 1898739,
+  "n_cells": 1882,
+  "n_faces": 6306,
+  "gap_voxel_fraction": 0.4437471395489322,
+  "D_vox": 0.026860650635993282,
+  "D_dressed": 0.024497903700225785,
+  "err": -0.08796313119092558,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.02776148487894581,
+   "gap": 0.03624961254731471,
+   "corrected": 7.640212619626029e-05,
+   "inlet box": 0.027647926877072602,
+   "outlet box": -0.003772295243078817
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.00695480077767502,
+   "misalignment (Prop. 3)": 0.009345366081910288,
+   "two-point difference": 0.04778733269287175
+  },
+  "budget_residual_rel": 4.475071288781457e-12,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 3234,
+    "area_share": 0.6849923767804378,
+    "flux_share": 0.6325663314121867,
+    "sin_area_weighted": 0.07114269367849618,
+    "rel_defect": 0.1263842047802259
+   },
+   "gap": {
+    "n": 3067,
+    "area_share": 0.31472428231547983,
+    "flux_share": 0.3673337067241672,
+    "sin_area_weighted": 0.07455026416923653,
+    "rel_defect": 0.1311045260199601
+   },
+   "corrected": {
+    "n": 5,
+    "area_share": 0.00028334090408235773,
+    "flux_share": 9.996186364627753e-05,
+    "sin_area_weighted": 0.7041953202123369,
+    "rel_defect": 0.4622529591631321
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.08796313119092558,
+   "no correction (S.n > 0)": -0.08797806750452575,
+   "|S|": -0.0840089628672086,
+   "|Sigma| counted": 0.3101630161657898
+  },
+  "cells_disconnected": 0,
+  "wall": 69.53600931167603
+ },
+ "benth_HR_111_r1": {
+  "tag": "benth_HR_111",
+  "rmin": 1,
+  "axis": 0,
+  "n_vox": 2722649,
+  "n_cells": 276551,
+  "n_faces": 981675,
+  "gap_voxel_fraction": 0.006696052263806315,
+  "D_vox": 0.06503056612470295,
+  "D_dressed": 0.06132584874996104,
+  "err": -0.05696886242136856,
+  "contrib_rel": {
+   "radical": 0.054794934006243114,
+   "mixed": 0.0016656011985695816,
+   "gap": 0.0003746582105395582,
+   "corrected": 2.0281626803870242e-05,
+   "inlet box": 1.1125729142310155e-05,
+   "outlet box": 0.00010226164335602418
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.0032395521072755766,
+   "misalignment (Prop. 3)": 0.026672098999640185,
+   "two-point difference": 0.026943823935240502
+  },
+  "budget_residual_rel": 6.714112337440209e-12,
+  "classes": {
+   "radical": {
+    "n": 949819,
+    "area_share": 0.9435449369013327,
+    "flux_share": 0.9444997137740475,
+    "sin_area_weighted": 0.2470939005129335,
+    "rel_defect": 0.2993086723216849
+   },
+   "mixed": {
+    "n": 21174,
+    "area_share": 0.049053141480046906,
+    "flux_share": 0.04728156307535416,
+    "sin_area_weighted": 0.22884451312815002,
+    "rel_defect": 0.24947774118214883
+   },
+   "gap": {
+    "n": 10414,
+    "area_share": 0.007267820999032313,
+    "flux_share": 0.008099259304193852,
+    "sin_area_weighted": 0.4385339787536925,
+    "rel_defect": 0.4357247180483708
+   },
+   "corrected": {
+    "n": 268,
+    "area_share": 0.00013410061958812075,
+    "flux_share": 0.0001194638464043608,
+    "sin_area_weighted": 0.9012807734723317,
+    "rel_defect": 0.9470255415390942
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.05696886242136856,
+   "no correction (S.n > 0)": -0.05697708527079737,
+   "|S|": 0.002452668188691387,
+   "|Sigma| counted": 0.319233240773267
+  },
+  "cells_disconnected": 0,
+  "wall": 84.09844779968262
+ },
+ "benth_HR_111_r2": {
+  "tag": "benth_HR_111",
+  "rmin": 2,
+  "axis": 0,
+  "n_vox": 2722649,
+  "n_cells": 9181,
+  "n_faces": 35470,
+  "gap_voxel_fraction": 0.31629784081605816,
+  "D_vox": 0.06503056612470391,
+  "D_dressed": 0.06049432533419251,
+  "err": -0.06975551745640074,
+  "contrib_rel": {
+   "radical": 7.567800566190725e-07,
+   "mixed": 0.03883627097720697,
+   "gap": 0.02980541526744703,
+   "corrected": -3.4293290691485957e-05,
+   "inlet box": 0.00013160589991556562,
+   "outlet box": 0.0010157617769788786
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.008493163685508221,
+   "misalignment (Prop. 3)": 0.01315262182318861,
+   "two-point difference": 0.04696236422532229
+  },
+  "budget_residual_rel": 4.548711859048626e-11,
+  "classes": {
+   "radical": {
+    "n": 3,
+    "area_share": 2.582890109390562e-05,
+    "flux_share": 3.555247140426188e-05,
+    "sin_area_weighted": 0.08927944035414771,
+    "rel_defect": 0.10046254165288049
+   },
+   "mixed": {
+    "n": 20884,
+    "area_share": 0.7668952007835456,
+    "flux_share": 0.7315928688177437,
+    "sin_area_weighted": 0.09298796006305458,
+    "rel_defect": 0.1404634081194877
+   },
+   "gap": {
+    "n": 14548,
+    "area_share": 0.2329570579021973,
+    "flux_share": 0.26822898525332567,
+    "sin_area_weighted": 0.12743591576035193,
+    "rel_defect": 0.16067778998348287
+   },
+   "corrected": {
+    "n": 35,
+    "area_share": 0.00012191241316323452,
+    "flux_share": 0.00014259345752653813,
+    "sin_area_weighted": 0.708102044747792,
+    "rel_defect": 0.6183523008079476
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06975551745640074,
+   "no correction (S.n > 0)": -0.06980551836510152,
+   "|S|": -0.06032380263698933,
+   "|Sigma| counted": 0.4207470091622314
+  },
+  "cells_disconnected": 0,
+  "wall": 62.39911198616028
+ },
+ "benth_HR_111_r3": {
+  "tag": "benth_HR_111",
+  "rmin": 3,
+  "axis": 0,
+  "n_vox": 2722649,
+  "n_cells": 2615,
+  "n_faces": 9200,
+  "gap_voxel_fraction": 0.42167756475403184,
+  "D_vox": 0.065030566124708,
+  "D_dressed": 0.06086927737457151,
+  "err": -0.06398973587522616,
+  "contrib_rel": {
+   "radical": -0.0,
+   "mixed": 0.038442199111221556,
+   "gap": 0.027285509782451242,
+   "corrected": -9.446695624718487e-05,
+   "inlet box": 5.1124203431902793e-05,
+   "outlet box": -0.0016946302611437882
+  },
+  "mech_rel": {
+   "sub-face gradient variation": 0.012435266763616263,
+   "misalignment (Prop. 3)": 0.014889726829934438,
+   "two-point difference": 0.03830824834387501
+  },
+  "budget_residual_rel": -4.4875809280012575e-12,
+  "classes": {
+   "radical": {
+    "n": 0,
+    "area_share": 0.0,
+    "flux_share": 0.0,
+    "sin_area_weighted": 0.0,
+    "rel_defect": 0.0
+   },
+   "mixed": {
+    "n": 4808,
+    "area_share": 0.6988575890973442,
+    "flux_share": 0.6556691911837157,
+    "sin_area_weighted": 0.06982699540698292,
+    "rel_defect": 0.13451011261580254
+   },
+   "gap": {
+    "n": 4387,
+    "area_share": 0.30101173269852066,
+    "flux_share": 0.34404261015047405,
+    "sin_area_weighted": 0.07854703564685377,
+    "rel_defect": 0.1586400849765093
+   },
+   "corrected": {
+    "n": 5,
+    "area_share": 0.00013067820413509922,
+    "flux_share": 0.0002881986658101954,
+    "sin_area_weighted": 0.8370465464688268,
+    "rel_defect": 0.2569315538666808
+   }
+  },
+  "D_rules_rel": {
+   "implemented max(S.n, |Sigma|/3)": -0.06398973587522616,
+   "no correction (S.n > 0)": -0.06400815575191898,
+   "|S|": -0.05796908463849826,
+   "|Sigma| counted": 0.41370932459889875
+  },
+  "cells_disconnected": 0,
+  "wall": 63.29001498222351
+ }
+}

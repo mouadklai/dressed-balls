@@ -1,0 +1,35 @@
+{
+ "calib": {
+  "rel_L2": 0.27236414976250223,
+  "n_faces": 159376,
+  "frac_faces_half_flux": 0.03754015661078205,
+  "rel_L2_half_flux_faces": 0.2297264604971938,
+  "median_rel_err": 0.6058284197702699,
+  "fluxweighted_mean_rel": 0.33187844039243947,
+  "flux_in_reversed_faces": 0.023907901201428466
+ },
+ "throat": {
+  "rel_L2": 0.7190345811601196,
+  "n_faces": 159376,
+  "frac_faces_half_flux": 0.03754015661078205,
+  "rel_L2_half_flux_faces": 0.7115569122622577,
+  "median_rel_err": 0.8419607726491452,
+  "fluxweighted_mean_rel": 0.7578599499416283,
+  "flux_in_reversed_faces": 0.02631853803772127
+ },
+ "speed_calib": {
+  "IoU_top10": 0.5201772955808415,
+  "relL1": 0.38102166834387724,
+  "relL1_on_top10_stokes_voxels": 0.28826108225282265
+ },
+ "speedsub_calib": {
+  "IoU_top10": 0.6200246783007227,
+  "relL1": 0.3014152211068625,
+  "relL1_on_top10_stokes_voxels": 0.27172359265564777
+ },
+ "speedsub_throat": {
+  "IoU_top10": 0.5799009832909303,
+  "relL1": 0.7199666552466853,
+  "relL1_on_top10_stokes_voxels": 0.7452650552299835
+ }
+}

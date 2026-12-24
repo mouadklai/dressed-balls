@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper.
+title: Finite volumes on dressed balls
+type: software
+license: MIT
+authors:
+  - family-names: Klai
+    given-names: Mouad
+preferred-citation:
+  type: article
+  title: "Finite volumes on dressed balls: a geometry-first method for transport, flow, drainage and reactions in complex pore spaces"
+  authors:
+    - family-names: Klai
+      given-names: Mouad
+  year: 2026
+  journal: arXiv preprint

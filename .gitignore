@@ -1,0 +1,15 @@
+# built by setup.py
+build/
+dressed_balls/kernels.c
+*.pyd
+*.so
+__pycache__/
+.ipynb_checkpoints/
+# images to download, see README.md
+data/*
+!data/README.md
+# intermediate pictures and new runs
+figures/renders/
+my_results/
+my_figures/
+.venv*/
